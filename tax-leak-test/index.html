@@ -243,12 +243,10 @@
   .ans.no[aria-pressed="true"] .mark{background:rgba(255,253,249,.2);border-color:rgba(255,253,249,.55);color:#fffdf9}
   .ans:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
   .ans:active{transform:scale(.99)}
-  /* hover는 마우스가 있는 기기에서만 — iOS 터치 후 색이 남는 문제 방지 */
+  /* 답변 버튼에는 hover 색을 주지 않는다.
+     iOS Safari는 탭한 요소의 :hover를 쓰레기처럼 붙잡아 두어, 다음 문항에서 색이 남은 것처럼 보인다.
+     선택은 aria-pressed="true"일 때만 색이 나오게 한다. */
   @media (hover:hover) and (pointer:fine){
-    .ans.yes:hover:not([aria-pressed="true"]){border-color:#e3b9ae;background:var(--danger-soft);color:var(--danger)}
-    .ans.yes:hover:not([aria-pressed="true"]) .mark{background:#fff;border-color:#e3b9ae;color:var(--danger)}
-    .ans.no:hover:not([aria-pressed="true"]){border-color:var(--teal-line);background:var(--teal-soft);color:var(--teal-dark)}
-    .ans.no:hover:not([aria-pressed="true"]) .mark{background:#fff;border-color:var(--teal-line);color:var(--teal-dark)}
     .btn:hover{background:var(--teal-dark);transform:translateY(-1px)}
     .btn-primary:hover{background:var(--teal-dark)}
     .linkbtn:hover{color:var(--teal-dark)}
