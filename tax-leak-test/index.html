@@ -225,7 +225,6 @@
     transition:transform .16s ease,background .16s ease,box-shadow .16s ease;
     -webkit-tap-highlight-color:transparent;width:100%;
   }
-  .btn:hover{background:var(--teal-dark);transform:translateY(-1px)}
   .btn:active{transform:translateY(0)}
   .btn svg{width:17px;height:17px}
   .btn-primary{background:var(--teal)}
@@ -266,17 +265,29 @@
     width:22px;height:22px;border-radius:7px;display:grid;place-items:center;flex:none;
     border:1px solid var(--line);background:#f7f5f0;color:var(--muted);
   }
-  .ans.yes:hover,.ans.yes:focus-visible{border-color:#e3b9ae;background:var(--danger-soft);color:var(--danger);outline:none}
-  .ans.yes:hover .mark,.ans.yes:focus-visible .mark{background:#fff;border-color:#e3b9ae;color:var(--danger)}
-  .ans.no:hover,.ans.no:focus-visible{border-color:var(--teal-line);background:var(--teal-soft);color:var(--teal-dark);outline:none}
-  .ans.no:hover .mark,.ans.no:focus-visible .mark{background:#fff;border-color:var(--teal-line);color:var(--teal-dark)}
+  /* 선택 상태: 지금 문항에 저장된 답만 표시 (새 문항은 미선택) */
+  .ans[aria-pressed="true"]{font-weight:800}
+  .ans.yes[aria-pressed="true"]{border-color:var(--danger);background:var(--danger);color:#fffdf9}
+  .ans.yes[aria-pressed="true"] .mark{background:rgba(255,253,249,.2);border-color:rgba(255,253,249,.55);color:#fffdf9}
+  .ans.no[aria-pressed="true"]{border-color:var(--teal);background:var(--teal);color:#fffdf9}
+  .ans.no[aria-pressed="true"] .mark{background:rgba(255,253,249,.2);border-color:rgba(255,253,249,.55);color:#fffdf9}
+  .ans:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
   .ans:active{transform:scale(.99)}
+  /* hover는 마우스가 있는 기기에서만 — iOS 터치 후 색이 남는 문제 방지 */
+  @media (hover:hover) and (pointer:fine){
+    .ans.yes:hover:not([aria-pressed="true"]){border-color:#e3b9ae;background:var(--danger-soft);color:var(--danger)}
+    .ans.yes:hover:not([aria-pressed="true"]) .mark{background:#fff;border-color:#e3b9ae;color:var(--danger)}
+    .ans.no:hover:not([aria-pressed="true"]){border-color:var(--teal-line);background:var(--teal-soft);color:var(--teal-dark)}
+    .ans.no:hover:not([aria-pressed="true"]) .mark{background:#fff;border-color:var(--teal-line);color:var(--teal-dark)}
+    .btn:hover{background:var(--teal-dark);transform:translateY(-1px)}
+    .btn-primary:hover{background:var(--teal-dark)}
+    .linkbtn:hover{color:var(--teal-dark)}
+  }
   .qfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
   .linkbtn{
     background:none;border:0;padding:8px 2px;color:var(--muted);
     font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;gap:5px;
   }
-  .linkbtn:hover{color:var(--teal-dark)}
   .linkbtn[disabled]{opacity:.35;cursor:default}
   .qhint{font-size:11.5px;color:#98a3b0;text-align:right}
 
@@ -543,8 +554,8 @@
         <h2 class="qtext" id="qtext" tabindex="-1">…</h2>
         <p class="qsub" id="qsub">…</p>
         <div class="answers">
-          <button class="ans yes" type="button" data-v="1"><span class="mark" aria-hidden="true">O</span>네, 그렇다</button>
-          <button class="ans no" type="button" data-v="0"><span class="mark" aria-hidden="true">X</span>아니요</button>
+          <button class="ans yes" type="button" data-v="1" aria-pressed="false"><span class="mark" aria-hidden="true">O</span>네, 그렇다</button>
+          <button class="ans no" type="button" data-v="0" aria-pressed="false"><span class="mark" aria-hidden="true">X</span>아니요</button>
         </div>
         <div class="qfoot">
           <button class="linkbtn" type="button" id="prevBtn" disabled>
@@ -872,7 +883,29 @@
     result.hidden = (el !== result);
   }
 
+  var ANS = Array.prototype.slice.call(document.querySelectorAll(".ans"));
+
+  /* iOS는 터치한 요소에 포커스/호버를 붙잡아 두므로, 문항을 바꿀 때 먼저 떼어낸다 */
+  function clearTouchState(){
+    var ae = document.activeElement;
+    if (ae && ae !== document.body && typeof ae.blur === "function"){
+      try{ ae.blur(); }catch(e){}
+    }
+    ANS.forEach(function(btn){ btn.classList.remove("is-selected"); });
+  }
+
+  /* 지금 문항에 저장된 답만 선택 표시 (새 문항은 둘 다 미선택) */
+  function syncAnswerButtons(){
+    var cur = answers[idx];
+    ANS.forEach(function(btn){
+      var on = (typeof cur === "number") && (Number(btn.dataset.v) === cur);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      if (on){ btn.classList.add("is-selected"); } else { btn.classList.remove("is-selected"); }
+    });
+  }
+
   function renderQ(){
+    clearTouchState();
     var item = QS[idx];
     $("qnum").textContent = "Q" + (idx+1) + " / " + QS.length;
     $("qtag").textContent = item.tag;
@@ -883,6 +916,7 @@
     $("pbar").style.width = Math.round(((idx + 1) / QS.length) * 100) + "%";
     $("qlive").textContent = "질문 " + (idx+1) + "번째, 전체 " + QS.length + "문항 중";
     $("prevBtn").disabled = (idx === 0);
+    syncAnswerButtons();
     $("qtext").focus({ preventScroll: true });
   }
 
