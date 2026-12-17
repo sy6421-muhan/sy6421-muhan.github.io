@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>애매한 경비처리 신호등 · 1인 사업자 회색지대 12선 (🟢🟡🔴)</title>
+<meta name="description" content="“이거 경비로 넣어도 되나?” 1인 사업자·프리랜서가 매달 마주치는 회색지대 12가지. 세무서가 보는 순서(사업 관련성 → 적격증빙 → 한도)대로 🟢안전 / 🟡주의 / 🔴위험으로 갈라 주고, 각 항목마다 방어법까지 정리했습니다.">
+<meta name="keywords" content="1인 사업자 경비처리, 프리랜서 경비, 애매한 경비, 가사경비, 접대비 3만원, 경조사비 20만원, 업무용승용차 1500만원, 업무사용비율, 소액자산 100만원 즉시경비, 적격증빙, 증명서류 수취 불성실 가산세, 사업용 카드, 재택 사업장, 구독료 경비, 종합소득세 필요경비">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f7f5f0">
+<link rel="canonical" href="https://sy6421-muhan.github.io/expense-signal/">
+
+<!-- Open Graph / 카카오톡·SNS 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="애매한 경비처리 신호등">
+<meta property="og:title" content="이거, 경비로 넣어도 되나? · 회색지대 12선 신호등">
+<meta property="og:description" content="혼자 먹은 점심, 집 월세, 테슬라 충전비, 축의금, 어도비 구독. 12가지 회색지대를 🟢🟡🔴로 갈라 드립니다. 항목마다 방어법 포함.">
+<meta property="og:image" content="https://sy6421-muhan.github.io/expense-signal/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="애매한 경비처리 신호등 — 1인 사업자 회색지대 12선">
+<meta property="og:url" content="https://sy6421-muhan.github.io/expense-signal/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="이거, 경비로 넣어도 되나? · 회색지대 12선 신호등">
+<meta name="twitter:description" content="혼자 먹은 점심, 집 월세, 차량 충전비, 축의금, 구독료. 12가지를 🟢🟡🔴로 갈라 드립니다.">
+<meta name="twitter:image" content="https://sy6421-muhan.github.io/expense-signal/og-cover.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "애매한 경비처리 신호등",
+  "url": "https://sy6421-muhan.github.io/expense-signal/",
+  "applicationCategory": "FinanceApplication",
+  "inLanguage": "ko-KR",
+  "description": "1인 사업자·프리랜서가 자주 마주치는 애매한 지출 12가지를 사업 관련성·적격증빙·한도 순서로 점검해 안전/주의/위험으로 나눠 주는 무료 참고 도구.",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+
+<style>
+  :root{
+    --paper:#f7f5f0;
+    --paper-2:#fffdf9;
+    --card:#ffffff;
+    --ink:#111a26;
+    --ink-soft:#3c4b5d;
+    --muted:#5e6c7c;
+    --line:#e5e1d8;
+    --line-2:#d8d3c7;
+    --teal:#0d6b5c;
+    --teal-dark:#084c42;
+    --teal-soft:#e8f2ee;
+    --teal-line:#bfd9d1;
+    --gold:#a97c37;
+    --gold-soft:#f7f0e1;
+    --warn:#9a531b;
+    --warn-soft:#fdf2e6;
+    --warn-line:#f0dcc2;
+    --danger:#9c3b2e;
+    --danger-soft:#fbeeea;
+    --danger-line:#efcfc7;
+    --dark:#152925;
+    --dark-2:#1b332e;
+    --radius:20px;
+    --radius-sm:13px;
+    --shadow:0 1px 2px rgba(17,26,38,.04), 0 10px 26px -18px rgba(17,26,38,.30);
+    --shadow-lg:0 2px 6px rgba(17,26,38,.05), 0 26px 60px -34px rgba(17,26,38,.38);
+    --font-sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo",-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Noto Sans KR",sans-serif;
+    --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+    --wrap:960px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:var(--font-sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+    overflow-x:hidden;
+  }
+  body.has-dock{padding-bottom:84px}
+  img,svg{display:block;max-width:100%}
+  a{color:var(--teal);text-decoration:none}
+  button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:20px}
+  @media (min-width:768px){.wrap{padding-inline:28px}}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  [hidden]{display:none !important}
+
+  /* ---------- 징검다리 연결바 (모든 페이지 공통) ---------- */
+  .tb{background:var(--ink);border-bottom:1px solid rgba(255,255,255,.08)}
+  .tb-in{
+    display:flex;align-items:center;gap:6px;
+    max-width:1160px;margin-inline:auto;padding:9px 16px;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+  }
+  .tb-in::-webkit-scrollbar{display:none}
+  .tb-lab{flex:none;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8fa0b3;padding-right:4px}
+  .tb a,.tb span.tb-soon{
+    flex:none;display:inline-flex;align-items:center;gap:5px;
+    padding:6px 11px;border-radius:999px;
+    font-size:12.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;
+    border:1px solid transparent;touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  .tb a{color:#dbe3ea}
+  .tb a.tb-cur{background:var(--teal-soft);color:var(--teal-dark);border-color:var(--teal-line)}
+  .tb span.tb-soon{color:#7d8da0;border:1px dashed rgba(255,255,255,.22);cursor:default}
+  .tb span.tb-soon b{font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:.06em;color:#8fa0b3;background:rgba(255,255,255,.07);padding:1px 5px;border-radius:4px;white-space:nowrap}
+  .tb a .tb-new{font-family:var(--font-mono);font-size:9px;font-weight:700;letter-spacing:.04em;color:#084c42;background:#bfd9d1;padding:1px 5px;border-radius:4px}
+
+  /* ---------- 헤더 ---------- */
+  .site-head{border-bottom:1px solid var(--line);background:rgba(255,253,249,.92)}
+  .head-in{display:flex;align-items:center;gap:12px;min-height:62px;padding-block:10px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--ink);min-width:0}
+  .brand-mark{
+    width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;
+    background:var(--teal);color:#fffdf9;box-shadow:inset 0 -8px 16px -10px rgba(0,0,0,.5);
+  }
+  .brand-mark svg{width:19px;height:19px}
+  .brand-txt{display:flex;flex-direction:column;line-height:1.18;min-width:0}
+  .brand-name{font-weight:800;font-size:15.5px;letter-spacing:-.02em;white-space:nowrap}
+  .brand-sub{font-size:11px;color:var(--muted);letter-spacing:.02em;white-space:nowrap}
+  .head-badge{
+    margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;
+    font-family:var(--font-mono);font-size:10.5px;color:var(--muted);
+    background:var(--gold-soft);border:1px solid #ecdfc6;border-radius:999px;
+    padding:5px 10px;white-space:nowrap;
+  }
+  .head-badge b{color:var(--gold);font-weight:600}
+  @media (max-width:430px){
+    .head-badge{padding:5px 9px}
+    .head-badge b{display:none}
+    .head-badge span{font-size:11px;color:var(--ink-soft);letter-spacing:0}
+  }
+
+  /* ---------- 히어로 ---------- */
+  .hero{
+    position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+    background:
+      radial-gradient(760px 380px at 8% -12%, #eaf3ef 0%, rgba(234,243,239,0) 62%),
+      radial-gradient(700px 420px at 99% 4%, #f8f1e3 0%, rgba(248,241,227,0) 68%),
+      linear-gradient(180deg,#fffdf9 0%,var(--paper) 100%);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(to right,rgba(17,26,38,.045) 1px,transparent 1px);
+    background-size:76px 100%;
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.5),transparent 72%);
+    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.5),transparent 72%);
+  }
+  .hero-in{position:relative;padding-block:36px 30px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;
+    background:var(--teal-soft);color:var(--teal-dark);border:1px solid var(--teal-line);
+    font-size:12px;font-weight:700;letter-spacing:.01em;
+  }
+  .eyebrow .lamp{margin:0}
+  h1{
+    margin:16px 0 12px;font-size:clamp(28px,6.6vw,44px);line-height:1.22;
+    letter-spacing:-.045em;font-weight:800;word-break:keep-all;
+  }
+  h1 em{font-style:normal;color:var(--teal);position:relative;white-space:nowrap}
+  h1 em::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:8px;background:rgba(13,107,92,.16);border-radius:2px;z-index:-1}
+  .lede{margin:0;color:var(--ink-soft);font-size:clamp(14.5px,3.7vw,16.5px);max-width:36em;word-break:keep-all}
+  .lede b{color:var(--ink);font-weight:700}
+  .lede .sig-word{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .lede .sig-word .lamp{margin-top:-1px}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+  .facts li{
+    display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--ink-soft);
+    background:#f6f4ef;border:1px solid var(--line);border-radius:999px;padding:5px 11px;
+  }
+  .facts li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+
+  /* ---------- 판단 3단계 ---------- */
+  .steps{
+    margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 18px 8px;box-shadow:var(--shadow);
+  }
+  .steps h2{margin:0 0 4px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .steps .sn{margin:0 0 14px;font-size:12.8px;color:var(--muted);word-break:keep-all}
+  .steps .sn b{color:var(--ink-soft)}
+  .step-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  @media (min-width:640px){.step-list{grid-template-columns:repeat(3,1fr);gap:12px}}
+  .step{position:relative;padding:12px 14px 13px;border-radius:var(--radius-sm);background:#fbfaf6;border:1px solid var(--line)}
+  .step .no{
+    font-family:var(--font-mono);font-size:10.5px;font-weight:700;color:var(--teal-dark);
+    background:var(--teal-soft);border:1px solid var(--teal-line);border-radius:6px;
+    padding:1px 6px;display:inline-block;margin-bottom:6px;
+  }
+  .step b{display:block;font-size:14px;letter-spacing:-.02em;margin-bottom:2px}
+  .step span{font-size:12.3px;color:var(--muted);line-height:1.55;word-break:keep-all}
+  .steps .foot{
+    margin:12px 0 12px;padding-top:12px;border-top:1px dashed var(--line);
+    font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;
+  }
+  .steps .foot a{font-weight:700;border-bottom:1px solid var(--teal-line)}
+
+  /* ---------- 범례 ---------- */
+  .legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0}
+  .lg-note{font-family:var(--font-mono);font-size:10.5px;color:#93a0ad;letter-spacing:.02em}
+  .lg{
+    display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;
+    font-size:12.3px;font-weight:700;border:1px solid;
+  }
+  .lg.green{color:var(--teal-dark);background:var(--teal-soft);border-color:var(--teal-line)}
+  .lg.yellow{color:var(--warn);background:var(--warn-soft);border-color:var(--warn-line)}
+  .lg.red{color:var(--danger);background:var(--danger-soft);border-color:var(--danger-line)}
+  .lg .c{font-family:var(--font-mono);font-size:11px;opacity:.75}
+  button.lg{
+    font-family:var(--font-sans);min-height:38px;padding:7px 13px;cursor:pointer;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  button.lg[aria-pressed="true"]{box-shadow:inset 0 0 0 1.5px currentColor}
+  button.lg:active{transform:scale(.985)}
+  button.lg:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .chip.sig-on{
+    background:#fffdf9;border-color:var(--ink);color:var(--ink);font-weight:800;
+    box-shadow:inset 0 0 0 1px var(--ink);
+  }
+  .chip.sig-on .lamp{box-shadow:none}
+
+  /* ---------- 램프 ---------- */
+  .lamp{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+  .lamp.green{background:#12806c;box-shadow:0 0 0 3px rgba(18,128,108,.14)}
+  .lamp.yellow{background:#c98a2e;box-shadow:0 0 0 3px rgba(201,138,46,.16)}
+  .lamp.red{background:#b4453a;box-shadow:0 0 0 3px rgba(180,69,58,.15)}
+
+  /* ---------- 필터 (sticky) ---------- */
+  .filters{
+    position:sticky;top:0;z-index:40;
+    background:rgba(247,245,240,.96);
+    -webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px);
+    border-bottom:1px solid var(--line);
+    padding:10px 0 9px;
+  }
+  .filters .in{display:flex;flex-direction:column;gap:8px}
+  .searchrow{display:flex;align-items:center;gap:8px}
+  .sbox{position:relative;flex:1;min-width:0}
+  .sbox svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);pointer-events:none}
+  #q{
+    width:100%;height:42px;padding:0 12px 0 34px;border-radius:11px;
+    border:1.5px solid var(--line);background:#fff;color:var(--ink);
+    font-family:var(--font-sans);font-size:15px;-webkit-appearance:none;appearance:none;
+  }
+  #q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+  #q::placeholder{color:#93a0ad;font-size:13.5px}
+  #q:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(13,107,92,.12)}
+  .count{flex:none;font-family:var(--font-mono);font-size:11px;color:var(--muted);letter-spacing:.02em;white-space:nowrap;padding-left:2px}
+  .count b{color:var(--ink);font-weight:700}
+  .chips{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:1px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:none;display:inline-flex;align-items:center;gap:6px;
+    min-height:34px;padding:6px 12px;border-radius:999px;
+    border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+    font-size:13px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;
+    transition:background .14s,border-color .14s,color .14s;
+  }
+  .chip .c{font-family:var(--font-mono);font-size:10.5px;font-weight:600;color:var(--muted)}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fffdf9}
+  .chip[aria-pressed="true"] .c{color:#b9c4cf}
+  .chip:active{transform:scale(.985)}
+  .chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .chip.sigchip{padding:6px 11px}
+
+  /* ---------- 목록 ---------- */
+  main{padding-bottom:8px}
+  .listhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:26px 0 12px}
+  .listhead h2{margin:0;font-size:16px;letter-spacing:-.02em;font-weight:800}
+  .listhead .hint{font-size:11.5px;color:var(--muted)}
+  .cards{display:grid;grid-template-columns:1fr;gap:12px;align-items:start}
+  @media (min-width:720px){.cards{grid-template-columns:1fr 1fr;gap:14px}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:15px 15px 6px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--line)}
+  .card[data-signal="green"]::before{background:var(--teal-line)}
+  .card[data-signal="yellow"]::before{background:#e4b978}
+  .card[data-signal="red"]::before{background:#d98b7e}
+  .card.is-hidden{display:none}
+  .card-top{display:flex;align-items:center;gap:7px;margin-bottom:9px;cursor:pointer}
+  .num{font-family:var(--font-mono);font-size:11px;font-weight:700;color:#98a3b0;letter-spacing:.04em}
+  .sig{
+    display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:999px;
+    font-size:11px;font-weight:800;letter-spacing:-.01em;border:1px solid;
+  }
+  .sig.green{color:var(--teal-dark);background:var(--teal-soft);border-color:var(--teal-line)}
+  .sig.yellow{color:var(--warn);background:var(--warn-soft);border-color:var(--warn-line)}
+  .sig.red{color:var(--danger);background:var(--danger-soft);border-color:var(--danger-line)}
+  .cat{font-family:var(--font-mono);font-size:10px;letter-spacing:.02em;color:var(--muted);background:#f4f2ec;border:1px solid var(--line);border-radius:6px;padding:2px 6px;white-space:nowrap}
+  .mine{
+    margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;
+    min-height:36px;padding:5px 10px 5px 8px;border-radius:999px;
+    border:1.5px solid var(--line);background:#fff;color:var(--muted);
+    font-size:11.5px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;
+    transition:background .14s,border-color .14s,color .14s;
+  }
+  .mine .mk{
+    width:15px;height:15px;border-radius:5px;border:1.5px solid var(--line-2);
+    display:grid;place-items:center;flex:none;background:#fbfaf6;
+  }
+  .mine .mk svg{width:10px;height:10px;opacity:0}
+  .mine[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fffdf9}
+  .mine[aria-pressed="true"] .mk{background:var(--teal);border-color:var(--teal);color:#fff}
+  .mine[aria-pressed="true"] .mk svg{opacity:1}
+  .mine:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+
+  details.dc{display:block}
+  details.dc > summary{
+    list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:10px;
+    padding:0 0 10px;-webkit-tap-highlight-color:transparent;
+  }
+  details.dc > summary::-webkit-details-marker{display:none}
+  details.dc > summary:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:6px}
+  details.dc > summary .tt{flex:1;min-width:0}
+  details.dc > summary .ttl{
+    display:block;font-size:16.5px;line-height:1.4;letter-spacing:-.025em;font-weight:800;
+    word-break:keep-all;color:var(--ink);
+  }
+  details.dc > summary .one{
+    display:block;margin-top:5px;font-size:13.2px;line-height:1.62;color:var(--ink-soft);
+    word-break:keep-all;
+  }
+  details.dc > summary .cv{
+    flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);
+    display:grid;place-items:center;color:var(--muted);margin-top:1px;
+    transition:transform .18s,background .18s,border-color .18s;
+  }
+  details.dc > summary .cv svg{width:12px;height:12px}
+  details.dc[open] > summary .cv{transform:rotate(180deg);background:var(--teal-soft);border-color:var(--teal-line);color:var(--teal-dark)}
+  details.dc[open] > summary .ttl{color:var(--teal-dark)}
+  .dbody{border-top:1px dashed var(--line);padding:13px 0 8px;animation:fade .2s ease-out}
+  @keyframes fade{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+  .block + .block{margin-top:13px}
+  .block h4{
+    margin:0 0 6px;font-size:11.5px;letter-spacing:.03em;font-weight:800;
+    display:flex;align-items:center;gap:6px;color:var(--ink);
+  }
+  .block h4 .tag{
+    font-family:var(--font-mono);font-size:9.5px;letter-spacing:.04em;font-weight:700;
+    padding:2px 6px;border-radius:5px;background:#f2efe8;border:1px solid var(--line);color:var(--muted);
+  }
+  .block.look h4 .tag{background:var(--danger-soft);border-color:var(--danger-line);color:var(--danger)}
+  .block.guard h4 .tag{background:var(--teal-soft);border-color:var(--teal-line);color:var(--teal-dark)}
+  .block ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+  .block li{position:relative;padding-left:13px;font-size:13px;line-height:1.66;color:var(--ink-soft);word-break:keep-all}
+  .block li::before{content:"";position:absolute;left:2px;top:9px;width:4px;height:4px;border-radius:50%;background:#cbbfa8}
+  .block li b{color:var(--ink);font-weight:700}
+  .block.guard li::before{background:var(--teal-line)}
+  .basis{
+    margin:14px 0 6px;padding-top:10px;border-top:1px solid var(--line);
+    font-family:var(--font-mono);font-size:10.5px;line-height:1.7;color:#93a0ad;letter-spacing:.01em;
+  }
+  .basis b{color:var(--muted);font-weight:600}
+
+  /* 빈 상태 */
+  .empty{
+    display:none;text-align:center;padding:34px 18px;border:1px dashed var(--line-2);
+    border-radius:var(--radius);background:var(--paper-2);color:var(--muted);font-size:13.5px;
+  }
+  .empty.show{display:block}
+  .empty b{display:block;color:var(--ink);font-size:15px;margin-bottom:6px}
+  .empty button{
+    margin-top:14px;min-height:42px;padding:0 18px;border-radius:11px;
+    border:1.5px solid var(--line);background:#fff;font-size:13.5px;font-weight:700;color:var(--ink-soft);
+  }
+
+  /* ---------- 점검표 ---------- */
+  .summary{margin-top:30px;scroll-margin-top:118px}
+  .sumcard{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;box-shadow:var(--shadow-lg);
+  }
+  .sumtop{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+  .sumtop h2{margin:0;font-size:17.5px;letter-spacing:-.03em;font-weight:800}
+  .sumtop .badge{
+    font-family:var(--font-mono);font-size:11px;color:var(--teal-dark);
+    background:var(--teal-soft);border:1px solid var(--teal-line);border-radius:999px;padding:3px 9px;white-space:nowrap;
+  }
+  .sumempty{color:var(--muted);font-size:13.3px;margin:8px 0 2px;word-break:keep-all}
+  .gauge{display:flex;gap:3px;margin:14px 0 4px;height:8px;border-radius:999px;overflow:hidden;background:#eee9df}
+  .gauge i{display:block;height:100%;transition:width .3s ease}
+  .gauge i.g{background:#12806c}
+  .gauge i.y{background:#d9a44f}
+  .gauge i.r{background:#b4453a}
+  .sumrow{display:flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-top:8px}
+  .sumrow b{font-weight:700}
+  .sumrow .r{color:var(--danger)}
+  .sumrow .y{color:var(--warn)}
+  .sumrow .g{color:var(--teal-dark)}
+  .sgroup{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+  .sgroup h3{margin:0 0 3px;font-size:13px;font-weight:800;display:flex;align-items:center;gap:7px}
+  .sgroup p.sg{margin:0 0 9px;font-size:12.2px;color:var(--muted);line-height:1.6;word-break:keep-all}
+  .sitem{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:8px 0;border-bottom:1px solid #f1eee7;font-size:13.2px;color:var(--ink-soft);
+  }
+  .sitem:last-child{border-bottom:0}
+  .sitem .t{font-weight:700;color:var(--ink);word-break:keep-all}
+  .sitem .act{font-size:12px;color:var(--muted);flex-basis:100%;line-height:1.55;word-break:keep-all;padding-left:2px}
+  .sumacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .btn-s{
+    flex:1 1 auto;min-height:44px;padding:0 16px;border-radius:12px;
+    border:1.5px solid var(--line);background:#fff;color:var(--ink);
+    font-size:13.5px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  }
+  .btn-s.primary{background:var(--teal);border-color:var(--teal);color:#fffdf9}
+  .btn-s:active{transform:scale(.99)}
+  .btn-s svg{width:15px;height:15px}
+  .btn-s:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+
+  /* ---------- 하단 독 (고정 체크 요약) ---------- */
+  .dock{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    padding:8px 12px calc(8px + env(safe-area-inset-bottom));
+    background:rgba(21,41,37,.97);border-top:1px solid rgba(255,255,255,.12);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    animation:dockin .22s ease-out;
+  }
+  @keyframes dockin{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+  .dock-in{max-width:var(--wrap);margin-inline:auto;display:flex;align-items:center;gap:10px}
+  .dock-txt{flex:1;min-width:0;font-size:12.5px;color:#dfe7e3;line-height:1.35}
+  .dock-txt b{color:#fffdf9;font-weight:800}
+  .dock-txt .dots{display:inline-flex;align-items:center;gap:8px;margin-left:2px;font-family:var(--font-mono);font-size:11px}
+  .dock-txt .dots span{display:inline-flex;align-items:center;gap:4px}
+  .dock-btn{
+    flex:none;min-height:40px;padding:0 14px;border-radius:11px;border:1px solid rgba(255,255,255,.2);
+    background:#e8f2ee;color:#084c42;font-size:13px;font-weight:800;white-space:nowrap;
+  }
+
+  /* ---------- 하단 징검다리 (다크 섹션) ---------- */
+  .bridge{
+    margin-top:42px;
+    background:
+      radial-gradient(620px 320px at 12% -10%, rgba(13,107,92,.42) 0%, rgba(13,107,92,0) 62%),
+      radial-gradient(520px 300px at 92% 8%, rgba(169,124,55,.24) 0%, rgba(169,124,55,0) 66%),
+      var(--dark);
+    color:#eef3f0;
+    border-top:1px solid #0e1e1b;border-bottom:1px solid #0e1e1b;
+    padding:38px 0 40px;
+  }
+  .bridge .eyebrow-d{
+    display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:999px;
+    background:rgba(232,242,238,.1);border:1px solid rgba(191,217,209,.28);
+    font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#bfd9d1;
+  }
+  .bridge h2{
+    margin:14px 0 8px;font-size:clamp(21px,4.6vw,28px);line-height:1.3;letter-spacing:-.035em;
+    font-weight:800;color:#fffdf9;word-break:keep-all;
+  }
+  .bridge h2 em{font-style:normal;color:#9ed3c4}
+  .bridge .blede{margin:0 0 22px;font-size:13.8px;color:#b9c8c2;max-width:34em;word-break:keep-all}
+  .bgrid{display:grid;grid-template-columns:1fr;gap:11px}
+  @media (min-width:640px){.bgrid{grid-template-columns:1fr 1fr}}
+  .bcard{
+    display:block;padding:16px 15px 14px;border-radius:15px;
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);
+    color:#eef3f0;text-decoration:none;
+  }
+  .bcard:active{background:rgba(255,255,255,.09)}
+  .bcard:focus-visible{outline:2px solid #9ed3c4;outline-offset:2px}
+  .bcard .bt{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+  .bcard .ic{
+    width:28px;height:28px;flex:none;border-radius:9px;display:grid;place-items:center;
+    background:rgba(232,242,238,.12);border:1px solid rgba(191,217,209,.26);font-size:14px;
+  }
+  .bcard .bg-tag{
+    font-family:var(--font-mono);font-size:9.5px;letter-spacing:.05em;
+    padding:2px 7px;border-radius:999px;background:rgba(158,211,196,.16);
+    border:1px solid rgba(158,211,196,.3);color:#c8e8de;
+  }
+  .bcard h3{margin:0 0 4px;font-size:15px;letter-spacing:-.02em;font-weight:800;color:#fffdf9;word-break:keep-all}
+  .bcard p{margin:0;font-size:12.4px;line-height:1.6;color:#a9b9b3;word-break:keep-all}
+  .bcard .go{display:inline-flex;align-items:center;gap:4px;margin-top:10px;font-size:12px;font-weight:800;color:#9ed3c4;font-family:var(--font-mono);letter-spacing:.02em}
+  .bcard .go::after{content:"→"}
+
+  /* ---------- 푸터 ---------- */
+  .site-foot{border-top:1px solid var(--line);background:#fffdf9;margin-top:0}
+  .foot-in{padding-block:24px 34px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 14px;padding:0;list-style:none;font-size:13px}
+  .foot-links a{font-weight:600;border-bottom:1px solid var(--teal-line)}
+  .disclaimer{margin:0;font-size:12px;color:var(--muted);line-height:1.72;word-break:keep-all}
+  .disclaimer b{color:var(--ink-soft)}
+  .basisbox{margin-top:16px;border:1px solid var(--line);border-radius:12px;background:#fbfaf6;padding:0 14px}
+  .basisbox summary{
+    list-style:none;cursor:pointer;padding:12px 0;font-size:12.5px;font-weight:700;color:var(--ink-soft);
+    display:flex;align-items:center;justify-content:space-between;gap:10px;-webkit-tap-highlight-color:transparent;
+  }
+  .basisbox summary::-webkit-details-marker{display:none}
+  .basisbox summary .cv{transition:transform .18s;font-size:11px;color:var(--muted)}
+  .basisbox[open] summary .cv{transform:rotate(180deg)}
+  .basisbox ul{margin:0 0 14px;padding-left:16px;color:var(--muted);font-size:11.8px;line-height:1.8}
+  .basisbox li b{color:var(--ink-soft)}
+  .copy{margin:14px 0 0;font-size:11.5px;color:#98a3b0;font-family:var(--font-mono)}
+  .tb-foot{margin-top:18px}
+  .tb-foot .tb{border-radius:12px;border:0}
+  .tb-foot .tb-in{padding:8px 10px;flex-wrap:wrap;overflow:visible}
+
+  .toast{
+    position:fixed;left:50%;bottom:92px;transform:translate(-50%,16px);
+    background:var(--ink);color:#fffdf9;border-radius:11px;padding:11px 18px;
+    font-size:13.5px;font-weight:600;box-shadow:var(--shadow-lg);
+    opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:80;
+    max-width:calc(100vw - 32px);text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 징검다리 연결바 (상단) ===== -->
+<nav class="tb" aria-label="도구 연결바">
+  <div class="tb-in">
+    <span class="tb-lab">도구</span>
+    <a href="https://sy6421-muhan.github.io/tax-helper/">절세나침반</a>
+    <a href="https://sy6421-muhan.github.io/tax-leak-test/">세금 새는 구멍 테스트</a>
+    <a class="tb-cur" href="https://sy6421-muhan.github.io/expense-signal/" aria-current="page">경비처리 신호등</a>
+    <a href="https://sy6421-muhan.github.io/bonus-bingo/">공짜 돈 빙고<span class="tb-new">NEW</span></a>
+    <a href="https://sy6421-muhan.github.io/cost-diet/">고정비 다이어트<span class="tb-new">NEW</span></a>
+  </div>
+</nav>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="https://sy6421-muhan.github.io/" aria-label="실무 도구 모음 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="5" y="2.6" width="14" height="18.8" rx="4.5"/><circle cx="12" cy="8" r="1.7" fill="currentColor" stroke="none"/><circle cx="12" cy="13" r="1.7" fill="currentColor" stroke="none" opacity=".55"/><circle cx="12" cy="18" r="1.7" fill="currentColor" stroke="none" opacity=".28"/></svg>
+      </span>
+      <span class="brand-txt">
+        <span class="brand-name">애매한 경비처리 신호등</span>
+        <span class="brand-sub">회색지대 12선 · 1인 사업자</span>
+      </span>
+    </a>
+    <p class="head-badge"><b>최종 업데이트</b><span>2026.12.18</span></p>
+  </div>
+</header>
+
+<main>
+  <!-- ===== 히어로 ===== -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <p class="eyebrow"><span class="lamp green" aria-hidden="true"></span><span class="lamp yellow" aria-hidden="true"></span><span class="lamp red" aria-hidden="true"></span>1인 사업자 · 프리랜서 · 소상공인</p>
+      <h1>이거, <em>경비</em>로 넣어도 되나?</h1>
+      <p class="lede">
+        검색하면 법조문만 나오고, 세무사께 물어보기엔 애매한 지출들.
+        매달 마주치는 <b>12가지 회색지대</b>를 세무서가 보는 순서대로 갈라
+        <b class="sig-word"><span class="lamp green" aria-hidden="true"></span>안전</b> /
+        <b class="sig-word"><span class="lamp yellow" aria-hidden="true"></span>주의</b> /
+        <b class="sig-word"><span class="lamp red" aria-hidden="true"></span>위험</b>으로 표시했습니다.
+        카드마다 <b>방어법</b>까지 붙였습니다.
+      </p>
+      <ul class="facts">
+        <li>12가지 · 3분</li>
+        <li>‘내 지출’ 체크하면 점검표</li>
+        <li>개인정보 입력 없음</li>
+      </ul>
+
+      <div class="steps">
+        <h2>먼저 알아둘 것</h2>
+        <p class="sn">세무서는 <b>이 순서</b>로 봅니다. 순서를 바꿔 “한도 안이니까 괜찮다”고 판단하면 대부분 걸립니다.</p>
+        <ol class="step-list">
+          <li class="step">
+            <span class="no">STEP 1</span>
+            <b>사업 관련성이 있나</b>
+            <span>누구와, 무엇 때문에 썼는지. 상대가 없는 지출은 여기서 이미 끝입니다.</span>
+          </li>
+          <li class="step">
+            <span class="no">STEP 2</span>
+            <b>적격증빙이 있나</b>
+            <span>건당 3만 원 초과면 카드·세금계산서·현금영수증. 없으면 한도 계산 전에 탈락합니다.</span>
+          </li>
+          <li class="step">
+            <span class="no">STEP 3</span>
+            <b>한도·비율 안인가</b>
+            <span>접대비 연 한도, 업무사용비율, 100만 원 즉시비용. 마지막에 보는 숫자입니다.</span>
+          </li>
+        </ol>
+        <div class="foot">
+          <span>내 장부 유형(간편/복식)부터 모르면 판단이 흔들립니다.</span>
+          <a href="https://www.hometax.go.kr" target="_blank" rel="noopener">홈택스에서 사업자 상태 확인</a>
+          <a href="tel:126">국세상담센터 126</a>
+        </div>
+      </div>
+
+      <div class="legend" role="group" aria-label="신호로 걸러 보기">
+        <button class="lg green" type="button" data-sig="green" aria-pressed="false"><span class="lamp green" aria-hidden="true"></span>안전 <span class="c">4</span></button>
+        <button class="lg yellow" type="button" data-sig="yellow" aria-pressed="false"><span class="lamp yellow" aria-hidden="true"></span>조건부 주의 <span class="c">5</span></button>
+        <button class="lg red" type="button" data-sig="red" aria-pressed="false"><span class="lamp red" aria-hidden="true"></span>위험 <span class="c">3</span></button>
+        <span class="lg-note">눌러서 신호별로 보기</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 필터 ===== -->
+  <div class="filters">
+    <div class="wrap in">
+      <div class="searchrow">
+        <div class="sbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+          <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" placeholder="키워드 검색: 테슬라, 축의금, 어도비…" aria-label="경비 항목 키워드 검색">
+        </div>
+        <span class="count" id="count" aria-live="polite">12개</span>
+      </div>
+      <div class="chips" role="group" aria-label="카테고리 필터">
+        <button class="chip sig-on" type="button" id="sigChip" hidden aria-label="신호 필터 해제"></button>
+        <button class="chip" type="button" data-cat="all" aria-pressed="true">전체 <span class="c">12</span></button>
+        <button class="chip" type="button" data-cat="food" aria-pressed="false">식비·접대 <span class="c">4</span></button>
+        <button class="chip" type="button" data-cat="home" aria-pressed="false">집·차량 <span class="c">3</span></button>
+        <button class="chip" type="button" data-cat="gear" aria-pressed="false">장비·구독 <span class="c">2</span></button>
+        <button class="chip" type="button" data-cat="proof" aria-pressed="false">인건비·증빙 <span class="c">3</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 12선 ===== -->
+  <div class="wrap">
+    <div class="listhead">
+      <h2>회색지대 12선</h2>
+      <span class="hint">카드를 눌러 펼치세요</span>
+    </div>
+
+    <div class="cards" id="cards">
+
+      <!-- 01 -->
+      <article class="card" data-cat="food" data-signal="red" data-id="1" data-keywords="점심 식대 혼밥 혼자 식사 회의비 식비 밥값 김밥 편의점 도시락 가사경비 업무추진비">
+        <div class="card-top">
+          <span class="num">01</span>
+          <span class="sig red"><span class="lamp red" aria-hidden="true"></span>위험</span>
+          <span class="cat">식비·접대</span>
+          <button class="mine" type="button" data-id="1" aria-pressed="false" aria-label="혼자 먹는 점심 식대 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">혼자 먹는 점심 식대</span>
+              <span class="one">사업주 혼자 먹은 끼니는 원칙적으로 가사경비입니다. ‘회의비’로 적어도 상대가 없으면 회의가 아닙니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>세무서가 보는 건 계정과목이 아니라 <b>‘누구와, 무엇 때문에’</b>입니다. 상대가 없는 1인 식대는 사업 관련성이 없어 필요경비에서 빠집니다(가사경비).</li>
+                <li>예외는 있습니다. 거래처·외주와 함께 먹은 자리(→ 접대비), <b>현장·출장으로 사업장을 비운 날</b>의 식사(→ 여비교통비 성격), 직원이 함께한 식사(→ 복리후생비). 어느 쪽이든 그날 어디를 왜 갔는지가 남아야 합니다.</li>
+                <li>매일 반복되는 개인 식대를 경비로 돌리면 연말에 한꺼번에 부인됩니다. 일반과세자라면 그 지출의 <b>매입세액까지</b> 함께 토해내야 합니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>영수증에 상대와 목적을 <b>그 자리에서</b> 메모하세요. 예: “OO기획 김 차장 — 시안 2차 미팅”.</li>
+                <li>혼자 먹은 날은 과감히 경비에서 빼는 게 낫습니다. 12,000원 아끼려다 1년치가 부인되는 구조입니다.</li>
+                <li>출장 식대는 방문지·일정이 남아야 인정 여지가 커집니다(방문기록·현장 사진·내비 기록).</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제33조①5호·시행령 제61조, 기본통칙 33-3 · 업종·장부 유형에 따라 판단이 다를 수 있습니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 02 -->
+      <article class="card" data-cat="food" data-signal="yellow" data-id="2" data-keywords="거래처 식사 술자리 회식 접대 접대비 업무추진비 기업업무추진비 3만원 적격증빙 술 회식비 유흥">
+        <div class="card-top">
+          <span class="num">02</span>
+          <span class="sig yellow"><span class="lamp yellow" aria-hidden="true"></span>주의</span>
+          <span class="cat">식비·접대</span>
+          <button class="mine" type="button" data-id="2" aria-pressed="false" aria-label="거래처와의 식사·술자리 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">거래처와의 식사·술자리</span>
+              <span class="one">접대비로 인정됩니다. 단 건당 3만 원을 넘으면 적격증빙이 없을 때 그 금액이 통째로 부인됩니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>3만 원 기준은 <b>2021년 이후 지출분</b>부터입니다. 정확히 3만 원은 증빙 없이도 됩니다. <b>간이영수증은 적격증빙이 아닙니다.</b></li>
+                <li>‘증빙 불비’와 ‘한도 초과’는 결과가 다릅니다. 증빙이 없으면 한도 계산 <b>전에</b> 빠지고, 한도는 연간 기본한도(1,200만 원, 중소기업 3,600만 원) + 수입금액의 0.3%입니다. 인적용역 사업자는 중소기업이 아니어서 1,200만 원 기준이라는 국세청 해석이 있습니다.</li>
+                <li>접대비는 <b>업무 관련이 있는 자</b>와의 지출이어야 합니다. 친구·친지와의 술자리는 접대비가 아니라 가사경비입니다.</li>
+                <li>유흥주점 등 소비성 지출은 한도와 별개로 부인 위험이 큽니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>결제는 <b>사업용 카드로 통일</b>하세요. 카드전표가 곧 적격증빙입니다.</li>
+                <li>영수증에 상대 회사·이름·인원을 남기세요. ‘누구’가 빠지면 접대비로 인정받기 어렵습니다.</li>
+                <li>3만 원 이하로 쪼개 결제하는 방식은 통하지 않습니다(한 차례 접대 기준). 오히려 소명만 어려워집니다.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제35조(기업업무추진비)·시행령 제83조 · 한도와 명의 요건은 업종·규모에 따라 다르니 세무사·국세상담센터 126 확인.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 03 -->
+      <article class="card" data-cat="home" data-signal="yellow" data-id="3" data-keywords="집 월세 관리비 전기세 전기요금 수도 난방 재택 재택근무 사업장 자가 아파트 오피스텔 임대차계약 명의 업무비율 안분 공과금">
+        <div class="card-top">
+          <span class="num">03</span>
+          <span class="sig yellow"><span class="lamp yellow" aria-hidden="true"></span>주의</span>
+          <span class="cat">집·차량</span>
+          <button class="mine" type="button" data-id="3" aria-pressed="false" aria-label="집에서 일할 때 월세·관리비·전기세 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">집에서 일할 때 월세·관리비·전기세</span>
+              <span class="one">집이 사업장이면 인정 여지가 있습니다. 문제는 ‘얼마를 업무로 쓰는지’를 설명할 수 있느냐입니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>출발점은 <b>사업자등록증의 사업장 주소</b>입니다. 주소가 집이 아니면 임차료·관리비는 거의 부인됩니다.</li>
+                <li>자가 주택은 임차료가 없으니 대상은 관리비·전기·수도·난방입니다. <b>업무 전용 면적 비율</b>로 안분하는 게 실무적입니다.</li>
+                <li>임대차계약서 명의가 배우자·가족이면 사업자의 지출로 보기 어려워 소명이 힘들어집니다.</li>
+                <li>주택 구입·전세 자금의 이자는 <b>업무 무관 자산</b> 비용으로 인정되지 않고, 재산세·종합부동산세도 원칙적으로 개인 부담입니다(업무 전용 부분 인정 여부는 세무서 확인).</li>
+                <li>관리비 안의 가사 성격 항목(청소·경비·공용 전기 등)은 분리해야 합니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>사업장 주소를 집으로 등록하고, <b>업무 전용 공간(면적·책상·장비)</b> 사진과 계산을 한 장으로 남기세요.</li>
+                <li>매달 <b>같은 비율</b>로 처리하세요. 달마다 비율이 바뀌면 설명이 무너집니다.</li>
+                <li>임대차계약은 가능하면 사업자 본인 명의로. 가족 명의라면 사업 통장에서 임차료가 나가는 흐름을 만들고 이체 내역을 남기세요.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제33조①5호·13호, 시행령 제61조·78조, 기본통칙 33-3 · 사업장 인정과 업무비율은 사실관계 판단입니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 04 -->
+      <article class="card" data-cat="home" data-signal="green" data-id="4" data-keywords="휴대폰 핸드폰 통신비 요금 인터넷 와이파이 KT SKT LGU+ 알뜰폰 안분 업무비율 부가세 매입세액">
+        <div class="card-top">
+          <span class="num">04</span>
+          <span class="sig green"><span class="lamp green" aria-hidden="true"></span>안전</span>
+          <span class="cat">집·차량</span>
+          <button class="mine" type="button" data-id="4" aria-pressed="false" aria-label="내 명의 휴대폰·인터넷 요금 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">내 명의 휴대폰·인터넷 요금</span>
+              <span class="one">내 명의·내 통장에서 나간 요금이면 업무 사용분만큼 경비입니다. 비율을 정해 두면 안전합니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>전액(100%)을 경비로 넣으면 먼저 의심받습니다. 업무 위주라도 개인 사용이 섞이는 게 통상입니다.</li>
+                <li>부가세도 <b>업무분만</b> 매입세액 공제 대상입니다. 개인분까지 공제하면 나중에 가산세가 붙습니다.</li>
+                <li>사업용 카드로 자동이체해 두면 카드전표가 자동으로 쌓여 증빙 걱정이 줄어듭니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>‘업무 70%’ 같은 비율을 정해 <b>1년 내내 그대로</b> 적용하세요. 근거는 통화·데이터 사용 비중과 거래처 연락 내역입니다.</li>
+                <li>가족 명의 회선(배우자·자녀)을 사업 경비로 넣는 건 별개 문제입니다. 명의가 다르면 소명부터 필요합니다.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제33조, 기본통칙 33-3 · 부가가치세법상 업무 관련분만 매입세액 공제.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 05 -->
+      <article class="card" data-cat="proof" data-signal="yellow" data-id="5" data-keywords="배우자 아내 와이프 집사람 가족카드 명의 카드 결제 사업용 카드 분리 부가세 매입세액 급여">
+        <div class="card-top">
+          <span class="num">05</span>
+          <span class="sig yellow"><span class="lamp yellow" aria-hidden="true"></span>주의</span>
+          <span class="cat">인건비·증빙</span>
+          <button class="mine" type="button" data-id="5" aria-pressed="false" aria-label="배우자·가족 명의 카드 결제 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">배우자·가족 명의 카드 결제</span>
+              <span class="one">실제 사업 지출이면 인정 여지가 있지만, 법인과 달리 명의 조항이 없어 실무에서는 ‘누가 썼는지’를 묻습니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>법인은 법인 명의 카드만 적격증빙이지만, <b>개인사업자(소득세법)에는 같은 명의 조항이 없습니다.</b> 그래서 가족 카드로 산 사업용 물품도 사업 관련성이 입증되면 인정 여지가 있습니다.</li>
+                <li>다만 홈택스 ‘사업용 신용카드’ 등록은 <b>사업자 명의 카드만</b> 됩니다. 가족 카드 결제분은 매입세액 공제·자동 수집이 안 되고 수동 증빙으로 남겨야 합니다.</li>
+                <li>실무에서는 ‘명의자가 쓴 것인지, 사업자가 쓴 것인지’를 먼저 묻습니다. 답이 없으면 부인됩니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li><b>사업자 명의 카드를 따로</b> 만들어 고정비·재료비를 전부 그 카드로 결제하세요. 가장 확실한 방어입니다.</li>
+                <li>가족 카드를 쓸 수밖에 없었다면 품목·용도·사용자를 메모하고, 사업 통장에서 정산한 이체 기록을 남기세요.</li>
+                <li>배우자에게 ‘급여’를 주는 구조는 실제 근로·원천징수·4대보험이 뒷받침되지 않으면 부인됩니다. 별도 상담이 필요한 영역입니다.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제35조·시행령 제83조, 제160조의2 · 법인 규정과 다르지만 실무 판단은 세무서에 확인이 필요합니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 06 -->
+      <article class="card" data-cat="home" data-signal="yellow" data-id="6" data-keywords="차 차량 자동차 업무용승용차 주유 주유비 충전 전기차 테슬라 보험 자동차세 통행료 리스 렌트 운행일지 업무사용비율 800만원 1500만원 감가상각 전용보험">
+        <div class="card-top">
+          <span class="num">06</span>
+          <span class="sig yellow"><span class="lamp yellow" aria-hidden="true"></span>주의</span>
+          <span class="cat">집·차량</span>
+          <button class="mine" type="button" data-id="6" aria-pressed="false" aria-label="업무용 차량 주유·충전·보험 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">업무용 차량 주유·충전·보험</span>
+              <span class="one">복식부기의무자는 업무사용비율만큼만 인정됩니다. 운행기록이 없으면 연 1,500만 원, 감가상각(리스 상각분)은 연 800만 원 한도로 갈립니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>업무용승용차 특례는 <b>복식부기의무자</b>에게 적용됩니다. 간편장부대상자는 특례 대상이 아니어서 일반 원칙(사업 관련 사용분)으로 판단합니다 — 계산은 단순하지만 사용 입증은 똑같이 필요합니다.</li>
+                <li>경차(1,000cc 이하 등), 9인승 이상 승합차, 화물차는 특례 대상이 아닙니다. 전기 승용차는 대상입니다.</li>
+                <li>업무전용자동차보험에 가입하지 않으면 1대까지는 업무사용비율만큼 인정되고, <b>2026년 발생분부터 2대째는 전액 불인정</b>입니다.</li>
+                <li>운행기록이 없으면 관련비용 <b>1,500만 원까지</b>를 업무사용 100%로 봅니다. 넘으면 1,500만 원 ÷ 관련비용 비율로 깎입니다.</li>
+                <li>감가상각은 5년 정액. 감가상각비(리스는 상각 상당액)는 <b>연 800만 원 한도</b>, 초과분은 다음 해로 이월됩니다.</li>
+                <li>비영업용 승용차의 구입·리스 <b>매입세액은 부가세 공제가 안 됩니다</b>(유류·수리의 업무분은 공제).</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>연초부터 <b>차량별 운행기록</b>(출발·도착·거리·용무)을 남기세요. 연말에 몰아 적으면 인정받기 어렵습니다.</li>
+                <li>보험사에 업무전용자동차보험 가입 여부를 확인하세요(개인은 차가 2대 이상일 때 사실상 필수).</li>
+                <li>총 주행거리 대비 업무 비중을 먼저 계산하고, 유류·충전·보험·자동차세·통행료에 <b>같은 비율</b>을 적용하세요.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제33조의2·시행령 제78조의3 · 장부 유형(간편/복식)·보유 대수에 따라 결론이 달라집니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 07 -->
+      <article class="card" data-cat="gear" data-signal="green" data-id="7" data-keywords="노트북 맥북 아이패드 태블릿 모니터 컴퓨터 장비 감가상각 즉시경비 100만원 소액자산 비품 의자 책상 장비구입">
+        <div class="card-top">
+          <span class="num">07</span>
+          <span class="sig green"><span class="lamp green" aria-hidden="true"></span>안전</span>
+          <span class="cat">장비·구독</span>
+          <button class="mine" type="button" data-id="7" aria-pressed="false" aria-label="작업용 노트북·아이패드·모니터 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">작업용 노트북·아이패드·모니터</span>
+              <span class="one">컴퓨터·주변기기·휴대전화는 금액과 상관없이, 사업에 쓴 날이 속한 해에 전액 경비로 넣을 수 있습니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li><b>개인용 컴퓨터(주변기기 포함)와 전화기</b>는 금액 제한 없이 즉시 필요경비 대상입니다(그해 장부에 비용으로 계상한 경우). 300만 원짜리 노트북도 됩니다.</li>
+                <li>그 밖의 감가상각자산은 <b>거래단위별 100만 원 이하</b>일 때 그해 전액 경비. 세트로만 쓸 수 있는 장비는 나눠 결제해도 한 단위로 봅니다.</li>
+                <li>기준은 결제일이 아니라 <b>사업에 사용한 날</b>입니다. 12월에 결제하고 1월에 받았다면 다음 해 경비입니다.</li>
+                <li>개업·사업 확장을 위해 산 자산은 100만 원 이하라도 즉시 경비에서 빠질 수 있습니다(컴퓨터·비품 등 열거 품목은 별도 규정).</li>
+                <li>가족과 함께 쓰는 기기라면 사업 사용분만 인정됩니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>살 때부터 장부에 <b>비용</b>으로 계상하세요. 자산으로 올려 두면 5년에 나눠 상각되어 첫해 경비가 1/5로 줄어듭니다.</li>
+                <li>카드전표·인보이스·사용 시작일을 한 폴더에 모으세요.</li>
+                <li>제품 사진과 작업 화면(사용 중인 파일) 스크린샷 한 장이 개인 겸용 소명에 가장 효과적입니다.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 시행령 제67조④·⑦ · 장부 유형에 따라 계상 방식이 달라집니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 08 -->
+      <article class="card" data-cat="food" data-signal="green" data-id="8" data-keywords="경조사 경조사비 축의금 조의금 부의금 청첩장 부고 결혼 장례 20만원 접대비 선물 명절선물">
+        <div class="card-top">
+          <span class="num">08</span>
+          <span class="sig green"><span class="lamp green" aria-hidden="true"></span>안전</span>
+          <span class="cat">식비·접대</span>
+          <button class="mine" type="button" data-id="8" aria-pressed="false" aria-label="거래처 경조사비 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">거래처 경조사비</span>
+              <span class="one">건당 20만 원 이하는 적격증빙 없이 접대비로 인정됩니다. 청첩장·부고 문자를 남기면 끝.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>20만 원은 <b>‘비용 한도’가 아니라 ‘증빙 기준금액’</b>입니다. 이 금액도 연간 접대비 한도 안에 포함됩니다.</li>
+                <li>20만 원을 넘겨 현금으로 냈다면, 신고서 기준으로 <b>그 건 전체</b>가 불산입으로 기재됩니다(법문은 모호해 세무서 확인 필요).</li>
+                <li>축의금은 카드 결제가 안 되니 이체 내역이 유일한 흔적입니다. 현금으로 냈다면 청첩장 외에 남는 게 없습니다.</li>
+                <li>거래처가 아닌 친구·친지 경조사는 사업 관련성이 없어 부인됩니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>청첩장·부고 문자·모바일 청첩장을 캡처해 <b>‘날짜_상호’</b> 이름으로 저장하세요.</li>
+                <li>계좌이체로 보내 이체 내역을 남기고, 누구에게 왜 보냈는지 한 줄 메모하세요.</li>
+                <li>20만 원을 넘길 일이면 카드 결제나 상품권(카드 구입)처럼 증빙이 남는 방법을 쓰세요.</li>
+                <li>명절 선물은 거래처는 접대비, 직원은 복리후생비로 구분됩니다.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제35조②·시행령 제83조② · 지출 성격에 따라 복리후생비로 분류될 수 있습니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 09 -->
+      <article class="card" data-cat="gear" data-signal="green" data-id="9" data-keywords="구독 구독료 소프트웨어 SW AI 챗지피티 챗GPT 클로드 미드저니 어도비 포토샵 피그마 프리미어 인보이스 해외결제 달러 대리납부">
+        <div class="card-top">
+          <span class="num">09</span>
+          <span class="sig green"><span class="lamp green" aria-hidden="true"></span>안전</span>
+          <span class="cat">장비·구독</span>
+          <button class="mine" type="button" data-id="9" aria-pressed="false" aria-label="AI·디자인·소프트웨어 구독료 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">AI·디자인·소프트웨어 구독료</span>
+              <span class="one">사업용 구독은 그냥 경비입니다. 문제는 증빙과 ‘중복 결제’뿐 — 카드전표와 인보이스를 한곳에 모으면 끝.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>3만 원 초과 구독은 카드·현금영수증 등 <b>적격증빙</b>이 필요합니다. 해외 결제라도 카드전표가 남으면 지출 증빙이 됩니다.</li>
+                <li>계좌이체로 해외 결제하면 세금계산서가 없어 소명이 어려워집니다. <b>카드 결제가 가장 깔끔</b>합니다.</li>
+                <li>개인 계정·개인 카드로 구독하면 사업 경비 입증이 약해집니다. 계정 이메일과 결제 카드를 사업용으로 통일하세요.</li>
+                <li>국외 사업자의 전자적 용역은 부가세 대리납부·매입세액 문제가 있어, 금액이 크면 확인이 필요합니다.</li>
+                <li>같은 기능의 툴을 두 개씩 결제하고 있다면 경비는 늘고 정리할 증빙만 늘어납니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>구독 결제를 <b>사업용 카드 한 장</b>으로 통일하세요. 연말에 카드 명세서 한 장이면 정리됩니다.</li>
+                <li>연간 결제는 결제한 해의 경비입니다. 12월에 연간 결제하면 그해 경비가 몰립니다.</li>
+                <li>매년 1월, 구독 목록을 만들어 ‘쓰는 것/버릴 것’을 정리하세요.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제160조의2 · 국외 사업자 전자적 용역의 부가세 처리는 결제 방식·사업자 여부에 따라 다릅니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 10 -->
+      <article class="card" data-cat="proof" data-signal="red" data-id="10" data-keywords="헬스장 헬스 건강검진 병원 병원비 의료비 복리후생비 직원 복지 단체보험 검진 운동">
+        <div class="card-top">
+          <span class="num">10</span>
+          <span class="sig red"><span class="lamp red" aria-hidden="true"></span>위험</span>
+          <span class="cat">인건비·증빙</span>
+          <button class="mine" type="button" data-id="10" aria-pressed="false" aria-label="헬스장·건강검진·개인 병원비 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">헬스장·건강검진·개인 병원비</span>
+              <span class="one">대표자 본인의 건강·체력 관리는 사업 경비가 아닙니다. 직원 몫만 복리후생비로 인정됩니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>개인사업자 본인의 병원비·헬스장·건강검진은 <b>가사·업무무관 지출</b>로 필요경비 불산입입니다. 의료비 세액공제로만 접근할 수 있습니다.</li>
+                <li>직원의 건강검진·단체보험료는 <b>복리후생비</b>로 인정 여지가 있습니다(한도·요건 확인). 직원이 없는 1인 사업자는 해당 직원 몫이 없습니다.</li>
+                <li>사업장 근로자의 법정 건강검진 비용은 사업주 부담분이 인정됩니다.</li>
+                <li>업무상 재해·직업병 치료비는 산재 처리와 함께 별도로 판단해야 합니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>‘체력이 곧 업무 능력’이라도 세법은 인정하지 않습니다. 금액이 크면 개인 지출로 돌리는 게 안전합니다.</li>
+                <li>직원 복지로 처리하려면 복지 규정을 문서로 만들고 <b>전 직원에게 동일하게</b> 적용하세요. 대표만 받으면 부인됩니다.</li>
+                <li>건강검진은 종합소득세 의료비 세액공제 요건을 확인해 개인 쪽으로 정리하세요.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제33조①5호·13호, 시행령 제61조·78조 · 직원 유무에 따라 결론이 갈립니다.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 11 -->
+      <article class="card" data-cat="food" data-signal="yellow" data-id="11" data-keywords="카페 커피 음료 작업 카페비 스타벅스 회의 미팅 작업실 공유오피스 간이영수증 소액 반복">
+        <div class="card-top">
+          <span class="num">11</span>
+          <span class="sig yellow"><span class="lamp yellow" aria-hidden="true"></span>주의</span>
+          <span class="cat">식비·접대</span>
+          <button class="mine" type="button" data-id="11" aria-pressed="false" aria-label="카페 음료·작업비 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">카페 음료·작업비</span>
+              <span class="one">거래처와의 미팅이면 접대비, 혼자 마신 커피면 가사경비입니다. 문제는 ‘매일’입니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>하루 5,000원 커피가 200일이면 100만 원입니다. 소액 반복은 금액보다 <b>설명 부담</b>이 커지는 지출입니다.</li>
+                <li>상대가 없는데 ‘회의비’로 적으면 1번 항목과 같은 논리로 부인됩니다. 계정과목이 아니라 사실이 기준입니다.</li>
+                <li>카페에서 거래처·외주와 미팅했다면 그 자체가 접대비입니다. 이 경우 3만 원 초과 시 적격증빙이 필요합니다.</li>
+                <li>충전식 선불카드로 결제하면 전표가 남지 않아 증빙이 사라질 수 있습니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>‘미팅’과 ‘혼자’를 구분하세요. 미팅은 상대·안건을 메모하고, 혼자는 경비에서 제외하세요.</li>
+                <li>반복되는 작업 공간 비용은 차라리 <b>공유오피스·작업실 사용료</b>로 정리하는 게 방어적입니다(임차료는 명확한 사업 경비).</li>
+                <li>간이영수증은 적격증빙이 아닙니다. 3만 원 초과 결제는 카드로 하세요.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제35조·제33조①5호, 시행령 제83조 · 사실관계 판단.</p>
+          </div>
+        </details>
+      </article>
+
+      <!-- 12 -->
+      <article class="card" data-cat="proof" data-signal="red" data-id="12" data-keywords="계좌이체 이체 세금계산서 계산서 현금영수증 적격증빙 미수취 가산세 2% 증명서류 원천징수 3.3% 지급명세서 프리랜서 외주 용역비">
+        <div class="card-top">
+          <span class="num">12</span>
+          <span class="sig red"><span class="lamp red" aria-hidden="true"></span>위험</span>
+          <span class="cat">인건비·증빙</span>
+          <button class="mine" type="button" data-id="12" aria-pressed="false" aria-label="세금계산서 없는 3만 원 초과 계좌이체 — 내 지출에도 있음"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>내 지출</button>
+        </div>
+        <details class="dc">
+          <summary>
+            <span class="tt">
+              <span class="ttl">세금계산서 없는 3만 원 초과 계좌이체</span>
+              <span class="one">계좌이체만으로는 적격증빙이 아닙니다. 경비로 인정되더라도 미수취 가산세 2%가 붙을 수 있습니다.</span>
+            </span>
+            <span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          </summary>
+          <div class="dbody">
+            <div class="block look">
+              <h4><span class="tag">관점</span>세무서·실무에서 보는 포인트</h4>
+              <ul>
+                <li>적격증빙은 <b>세금계산서·계산서·카드전표·현금영수증·매입자발행계산서</b>입니다. 이체 확인증·간이영수증은 해당하지 않습니다.</li>
+                <li>적격증빙이 없어도 계약서·이체 내역·대화·결과물로 실제 지출이 입증되면 경비 자체는 인정될 수 있습니다. 다만 ‘증빙 없음 = 경비 부인’이 아니라 <b>입증 책임이 나에게 넘어오는</b> 구조입니다.</li>
+                <li>미수취 금액의 <b>2%</b>가 증명서류 수취 불성실 가산세로 붙습니다(소규모사업자·추계신고자는 제외). 부가세 매입세액은 공제받지 못합니다.</li>
+                <li>인적용역(프리랜서) 대금이면 3.3% 원천징수와 지급명세서 제출 의무가 따로 있습니다.</li>
+              </ul>
+            </div>
+            <div class="block guard">
+              <h4><span class="tag">방어</span>이렇게 해두면 안전</h4>
+              <ul>
+                <li>돈을 보내기 전 30초: 상대 <b>사업자등록번호</b>를 받아 세금계산서를 요청하세요. 어려우면 카드 결제로 전환하세요.</li>
+                <li>이미 보냈다면 계약서·작업 지시·결과물·이체 내역을 한 폴더에 묶어 두세요. 이게 소명 자료입니다.</li>
+                <li>인적용역 대금은 원천징수영수증도 증빙이 됩니다. 지급명세서 제출 기한을 함께 챙기세요.</li>
+              </ul>
+            </div>
+            <p class="basis"><b>근거</b> 소득세법 제160조의2·제81조의6, 시행령 제83조·제147조 · 소규모사업자·추계 여부에 따라 가산세가 갈립니다.</p>
+          </div>
+        </details>
+      </article>
+
+    </div>
+
+    <div class="empty" id="empty">
+      <b>맞는 항목이 없습니다</b>
+      업종·상황에 따라 다른 항목일 수 있어요. ‘테슬라’, ‘축의금’, ‘구독’처럼 단어 하나로 다시 찾아보세요.
+      <br><button type="button" id="resetAll">전체 12개 다시 보기</button>
+    </div>
+
+    <!-- ===== 점검표 ===== -->
+    <section class="summary" id="summary" aria-labelledby="sumTitle">
+      <div class="sumcard">
+        <div class="sumtop">
+          <h2 id="sumTitle">내 점검표</h2>
+          <span class="badge" id="sumBadge">표시 0개 / 12</span>
+        </div>
+        <p class="sumempty" id="sumEmpty">카드 오른쪽 위 <b>‘내 지출’</b>을 누르면, 내 지출에 있는 항목만 모아 신호별로 정리해 드립니다. 이 브라우저에만 저장되고 어디로도 전송되지 않습니다.</p>
+        <div class="gauge" id="gauge" aria-hidden="true"><i class="g" style="width:0"></i><i class="y" style="width:0"></i><i class="r" style="width:0"></i></div>
+        <div class="sumrow" id="sumRow" hidden>
+          <span class="g"><span class="lamp green" aria-hidden="true"></span>안전 <b id="nG">0</b></span>
+          <span class="y"><span class="lamp yellow" aria-hidden="true"></span>주의 <b id="nY">0</b></span>
+          <span class="r"><span class="lamp red" aria-hidden="true"></span>위험 <b id="nR">0</b></span>
+        </div>
+        <div id="sumGroups"></div>
+        <div class="sumacts" id="sumActions" hidden>
+          <button class="btn-s primary" type="button" id="copyBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 5.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h.5"/></svg>
+            점검표 복사
+          </button>
+          <button class="btn-s" type="button" id="clearBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>
+            전체 해제
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== 하단 징검다리 (다크) ===== -->
+  <section class="bridge" aria-labelledby="bridgeTitle">
+    <div class="wrap">
+      <span class="eyebrow-d">다음 도구</span>
+      <h2 id="bridgeTitle">이것도 <em>놓치고 계실 수 있어요</em></h2>
+      <p class="blede">경비는 ‘어디까지 되나’만 봐도 절반입니다. 나머지 절반은 ‘안 낸 세금’과 ‘내는 돈’에 있습니다.</p>
+      <div class="bgrid">
+        <a class="bcard" href="https://sy6421-muhan.github.io/tax-helper/">
+          <div class="bt"><span class="ic" aria-hidden="true">🧭</span><span class="bg-tag">운영 중</span></div>
+          <h3>절세나침반</h3>
+          <p>노란우산·연금저축·IRP까지 넣어 종합소득세 절세액을 모의 계산합니다.</p>
+          <span class="go">계산하러 가기</span>
+        </a>
+        <a class="bcard" href="https://sy6421-muhan.github.io/tax-leak-test/">
+          <div class="bt"><span class="ic" aria-hidden="true">💧</span><span class="bg-tag">운영 중</span></div>
+          <h3>세금 새는 구멍 테스트</h3>
+          <p>OX 7문항으로 내가 놓치고 있는 항목만 골라 30초씩 짚어 줍니다.</p>
+          <span class="go">1분 테스트</span>
+        </a>
+        <a class="bcard" href="https://sy6421-muhan.github.io/bonus-bingo/">
+          <div class="bt"><span class="ic" aria-hidden="true">🎯</span><span class="bg-tag">새 도구</span></div>
+          <h3>숨은 공짜 돈 빙고판</h3>
+          <p>국세·지방세 환급금부터 잠자는 카드포인트까지, 조회만 하면 되는 돈 9칸.</p>
+          <span class="go">빙고 확인</span>
+        </a>
+        <a class="bcard" href="https://sy6421-muhan.github.io/cost-diet/">
+          <div class="bt"><span class="ic" aria-hidden="true">📉</span><span class="bg-tag">새 도구</span></div>
+          <h3>고정비 다이어트 처방전</h3>
+          <p>매달 새는 구독료·기장료·통신비를 입력하면 대체 조합 처방전을 뽑아 줍니다.</p>
+          <span class="go">처방전 받기</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <ul class="foot-links">
+      <li><a href="https://sy6421-muhan.github.io/">실무 도구 모음</a></li>
+      <li><a href="https://sy6421-muhan.github.io/tax-helper/">절세나침반</a></li>
+      <li><a href="https://www.hometax.go.kr">홈택스</a></li>
+      <li><a href="https://www.nts.go.kr">국세청</a></li>
+      <li><a href="tel:126">국세상담센터 126</a></li>
+      <li><a href="https://www.semas.or.kr">소상공인시장진흥공단</a></li>
+    </ul>
+    <p class="disclaimer">
+      <b>면책</b> — 이 페이지는 참고 자료이며 세무 상담이 아닙니다. 세법 수치·한도는 개정되고, 같은 지출도 <b>업종·장부 유형(간편/복식)·과세유형·보유 자산</b>에 따라 결론이 달라집니다.
+      신고 전에는 국세상담센터(126)나 세무사에게 본인 상황으로 확인해 주세요.
+    </p>
+
+    <details class="basisbox">
+      <summary>이 페이지가 참고한 기준 <span class="cv" aria-hidden="true">▾</span></summary>
+      <ul>
+        <li><b>적격증빙·건당 3만 원</b> — 2021년 이후 지출분부터 건당 3만 원 초과 시 적격증빙 필요. 증명서류는 확정신고기간 종료일부터 5년 보관(소득세법 제160조의2).</li>
+        <li><b>경조사비 20만 원</b> — 경조금의 증빙 기준금액(소득세법 제35조②, 시행령 제83조②).</li>
+        <li><b>접대비 한도</b> — 기본한도 1,200만 원(중소기업 3,600만 원) + 수입금액의 0.3%(소득세법 제35조③). 인적용역 사업자는 1,200만 원 기준이라는 국세청 해석이 있습니다.</li>
+        <li><b>업무용승용차</b> — 복식부기의무자에게 적용. 운행기록 미작성 시 연 1,500만 원, 감가상각비·임차료 상각분은 연 800만 원 한도(소득세법 제33조의2, 시행령 제78조의3).</li>
+        <li><b>즉시경비</b> — 개인용 컴퓨터(주변기기 포함)·전화기는 금액 제한 없이, 그 밖의 자산은 거래단위 100만 원 이하일 때 그해 필요경비(소득세법 시행령 제67조④·⑦).</li>
+        <li><b>증명서류 수취 불성실 가산세</b> — 미수취 금액의 2%, 소규모사업자·추계신고자는 제외(소득세법 제81조의6, 시행령 제147조).</li>
+        <li><b>가사경비·업무무관 지출</b> — 필요경비 불산입(소득세법 제33조①5호·13호, 시행령 제61조·78조, 기본통칙 33-3).</li>
+      </ul>
+    </details>
+
+    <p class="copy">© 2026 실무 도구 모음 · 최종 업데이트 2026.12.18</p>
+
+    <div class="tb-foot">
+      <nav class="tb" aria-label="도구 연결바 (하단)">
+        <div class="tb-in">
+          <span class="tb-lab">도구</span>
+          <a href="https://sy6421-muhan.github.io/tax-helper/">절세나침반</a>
+          <a href="https://sy6421-muhan.github.io/tax-leak-test/">세금 새는 구멍 테스트</a>
+          <a class="tb-cur" href="https://sy6421-muhan.github.io/expense-signal/" aria-current="page">경비처리 신호등</a>
+          <a href="https://sy6421-muhan.github.io/bonus-bingo/">공짜 돈 빙고<span class="tb-new">NEW</span></a>
+          <a href="https://sy6421-muhan.github.io/cost-diet/">고정비 다이어트<span class="tb-new">NEW</span></a>
+        </div>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 고정 하단 독 ===== -->
+<div class="dock" id="dock" hidden>
+  <div class="dock-in">
+    <span class="dock-txt">
+      내 지출 <b id="dockN">0</b>개
+      <span class="dots"><span><span class="lamp green" aria-hidden="true"></span><b id="dockG">0</b></span><span><span class="lamp yellow" aria-hidden="true"></span><b id="dockY">0</b></span><span><span class="lamp red" aria-hidden="true"></span><b id="dockR">0</b></span></span>
+    </span>
+    <button class="dock-btn" type="button" id="dockBtn">점검표 보기</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var SITE = "https://sy6421-muhan.github.io/expense-signal/";
+  var KEY = "expense-signal-mine-v1";
+  var SIG_LABEL = { green:"🟢 안전", yellow:"🟡 주의", red:"🔴 위험" };
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
+  var mineBtns = Array.prototype.slice.call(document.querySelectorAll(".mine"));
+  var catChips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-cat]'));
+  var sigBtns = Array.prototype.slice.call(document.querySelectorAll('.lg[data-sig]'));
+  var sigChip = document.getElementById("sigChip");
+  var SIG_TXT = { green:"안전", yellow:"주의", red:"위험" };
+  var qInput = document.getElementById("q");
+  var countEl = document.getElementById("count");
+  var emptyEl = document.getElementById("empty");
+
+  var state = { cat:"all", sig:"all", q:"" };
+  var mine = loadMine();
+
+  function $(id){ return document.getElementById(id); }
+
+  function loadMine(){
+    var set = {};
+    try{
+      var raw = localStorage.getItem(KEY);
+      if (raw){
+        JSON.parse(raw).forEach(function(id){ set[String(id)] = true; });
+      }
+    }catch(e){}
+    return set;
+  }
+  function saveMine(){
+    try{ localStorage.setItem(KEY, JSON.stringify(Object.keys(mine))); }catch(e){}
+  }
+  function mineCount(){
+    return Object.keys(mine).filter(function(k){ return mine[k]; }).length;
+  }
+
+  function norm(s){
+    return String(s || "").toLowerCase().replace(/\s+/g,"");
+  }
+
+  /* ---------- 필터 ---------- */
+  function applyFilter(){
+    var q = norm(state.q);
+    var shown = 0;
+    cards.forEach(function(card){
+      var okCat = (state.cat === "all") || (card.dataset.cat === state.cat);
+      var okSig = (state.sig === "all") || (card.dataset.signal === state.sig);
+      var okQ = true;
+      if (q){
+        var hay = norm(card.dataset.keywords + " " + card.textContent);
+        okQ = hay.indexOf(q) !== -1;
+      }
+      var show = okCat && okSig && okQ;
+      card.classList.toggle("is-hidden", !show);
+      if (show) shown++;
+    });
+    countEl.innerHTML = "<b>" + shown + "</b>개";
+    emptyEl.classList.toggle("show", shown === 0);
+  }
+
+  function setChip(list, attr, value){
+    list.forEach(function(chip){
+      chip.setAttribute("aria-pressed", chip.dataset[attr] === value ? "true" : "false");
+    });
+  }
+
+  catChips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      state.cat = chip.dataset.cat;
+      setChip(catChips, "cat", state.cat);
+      applyFilter();
+    });
+  });
+
+  function applySignal(sig, scroll){
+    state.sig = sig;
+    sigBtns.forEach(function(b){
+      b.setAttribute("aria-pressed", b.dataset.sig === sig ? "true" : "false");
+    });
+    if (sig === "all"){
+      sigChip.hidden = true;
+      sigChip.innerHTML = "";
+    } else {
+      sigChip.hidden = false;
+      sigChip.innerHTML = '<span class="lamp ' + sig + '" aria-hidden="true"></span>' + SIG_TXT[sig] +
+        ' <span aria-hidden="true" style="opacity:.65">✕</span>';
+    }
+    applyFilter();
+    if (scroll){
+      var head = document.querySelector(".listhead");
+      var top = head.getBoundingClientRect().top + window.pageYOffset - 104;
+      if (window.pageYOffset < top - 40) window.scrollTo({ top: top, behavior: "smooth" });
+    }
+  }
+
+  sigBtns.forEach(function(b){
+    b.addEventListener("click", function(){
+      applySignal(state.sig === b.dataset.sig ? "all" : b.dataset.sig, true);
+    });
+  });
+  sigChip.addEventListener("click", function(){ applySignal("all", false); });
+
+  var qTimer = null;
+  qInput.addEventListener("input", function(){
+    clearTimeout(qTimer);
+    qTimer = setTimeout(function(){
+      state.q = qInput.value;
+      applyFilter();
+    }, 120);
+  });
+  qInput.addEventListener("keydown", function(e){
+    if (e.key === "Enter"){
+      e.preventDefault();
+      qInput.blur();
+      state.q = qInput.value;
+      applyFilter();
+    }
+  });
+
+  $("resetAll").addEventListener("click", function(){
+    state = { cat:"all", sig:"all", q:"" };
+    qInput.value = "";
+    setChip(catChips, "cat", "all");
+    applySignal("all", false);
+    applyFilter();
+  });
+
+  /* ---------- 내 지출 체크 ---------- */
+  function renderMine(){
+    mineBtns.forEach(function(btn){
+      var on = !!mine[btn.dataset.id];
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    cards.forEach(function(card){
+      var on = !!mine[card.dataset.id];
+      card.style.boxShadow = on ? "0 2px 6px rgba(17,26,38,.05), 0 18px 40px -30px rgba(13,107,92,.55)" : "";
+      card.style.borderColor = on ? "#bfd9d1" : "";
+    });
+    renderSummary();
+  }
+
+  mineBtns.forEach(function(btn){
+    btn.addEventListener("click", function(e){
+      e.stopPropagation();
+      var id = btn.dataset.id;
+      if (mine[id]) delete mine[id];
+      else mine[id] = true;
+      saveMine();
+      renderMine();
+    });
+  });
+
+  /* 카드 상단(번호·배지)을 눌러도 펼쳐지게 — 엄지로 잡기 쉽게 */
+  cards.forEach(function(card){
+    var top = card.querySelector(".card-top");
+    if (!top) return;
+    top.addEventListener("click", function(e){
+      if (e.target.closest(".mine")) return;
+      var d = card.querySelector("details");
+      if (d) d.open = !d.open;
+    });
+  });
+
+  /* ---------- 점검표 ---------- */
+  var ADVICE = {
+    red: "지금 장부에 그대로 넣어 두면 나중에 통째로 부인될 수 있습니다. 이번 신고 전에 정리하거나, 금액이 크면 세무사에게 먼저 보여 주세요.",
+    yellow: "없애라는 게 아니라 ‘설명할 수 있게’ 만드는 항목입니다. 근거 한 장(비율·운행기록·영수증 메모)을 남기면 대부분 방어됩니다.",
+    green: "그대로 두세요. 증빙 보관(카드전표·인보이스)만 유지하면 됩니다."
+  };
+  var ACTION = {
+    "1":"혼자 먹은 날은 경비에서 빼고, 함께 먹은 자리는 상대·목적을 영수증에 메모",
+    "2":"사업용 카드로 결제하고 상대 회사·이름·인원을 남기기",
+    "3":"사업장 주소를 집으로 등록 + 업무 전용 면적·비율을 한 장으로 정리",
+    "4":"업무 비율(예: 70%)을 정해 1년 내내 동일 적용, 사업용 카드로 자동이체",
+    "5":"사업자 명의 카드를 따로 만들어 고정비는 전부 그 카드로",
+    "6":"차량별 운행기록 시작, 업무전용자동차보험 가입 여부 확인",
+    "7":"구매한 해에 ‘비용’으로 계상, 카드전표·사용 시작일 보관",
+    "8":"청첩장·부고 문자 캡처 저장 + 계좌이체로 지급",
+    "9":"구독 결제를 사업용 카드 1장으로 통일, 인보이스 PDF 보관",
+    "10":"개인 지출로 돌리거나, 직원 복지라면 규정을 만들어 전 직원 동일 적용",
+    "11":"미팅과 혼자를 구분, 반복되면 공유오피스·작업실 사용료로 정리",
+    "12":"보내기 전 사업자등록번호 받아 세금계산서 요청(안 되면 카드), 계약서·결과물 보관"
+  };
+
+  function renderSummary(){
+    var ids = Object.keys(mine).filter(function(k){ return mine[k]; });
+    var g = 0, y = 0, r = 0;
+    var groups = { red:[], yellow:[], green:[] };
+
+    ids.forEach(function(id){
+      var card = document.querySelector('.card[data-id="' + id + '"]');
+      if (!card) return;
+      var sig = card.dataset.signal;
+      if (sig === "red") r++;
+      else if (sig === "yellow") y++;
+      else g++;
+      groups[sig].push({
+        id: id,
+        sig: sig,
+        title: card.querySelector(".ttl").textContent,
+        action: ACTION[id] || ""
+      });
+    });
+
+    var total = g + y + r;
+    $("sumBadge").textContent = "표시 " + total + "개 / 12";
+    $("nG").textContent = g; $("nY").textContent = y; $("nR").textContent = r;
+    $("dockN").textContent = total;
+    $("dockG").textContent = g; $("dockY").textContent = y; $("dockR").textContent = r;
+    $("sumEmpty").hidden = total > 0;
+    $("sumRow").hidden = total === 0;
+    $("sumActions").hidden = total === 0;
+
+    var pct = function(n){ return total ? (n / total * 100) : 0; };
+    var bars = $("gauge").children;
+    bars[0].style.width = pct(g) + "%";
+    bars[1].style.width = pct(y) + "%";
+    bars[2].style.width = pct(r) + "%";
+
+    var html = "";
+    ["red","yellow","green"].forEach(function(sig){
+      if (!groups[sig].length) return;
+      html += '<div class="sgroup">' +
+        '<h3><span class="lamp ' + sig + '" aria-hidden="true"></span>' + SIG_TXT[sig] +
+        ' <span style="font-family:var(--font-mono);font-size:11px;color:var(--muted);font-weight:600">' + groups[sig].length + '개</span></h3>' +
+        '<p class="sg">' + ADVICE[sig] + '</p>';
+      groups[sig].forEach(function(it){
+        html += '<div class="sitem"><span class="t">' + esc(it.title) + '</span>' +
+          '<span class="act">→ ' + esc(it.action) + '</span></div>';
+      });
+      html += '</div>';
+    });
+    $("sumGroups").innerHTML = html;
+
+    var dock = $("dock");
+    if (total > 0){ dock.hidden = false; document.body.classList.add("has-dock"); }
+    else { dock.hidden = true; document.body.classList.remove("has-dock"); }
+  }
+
+  function esc(s){
+    return String(s).replace(/[&<>"]/g, function(c){
+      return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c];
+    });
+  }
+
+  $("dockBtn").addEventListener("click", function(){
+    var el = $("summary");
+    var y = el.getBoundingClientRect().top + window.pageYOffset - 108;
+    window.scrollTo({ top: y, behavior: "smooth" });
+  });
+
+  $("clearBtn").addEventListener("click", function(){
+    mine = {};
+    saveMine();
+    renderMine();
+    toast("표시를 모두 지웠습니다");
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var ids = Object.keys(mine).filter(function(k){ return mine[k]; });
+    var lines = ["[내 애매한 경비 점검]"];
+    ["red","yellow","green"].forEach(function(sig){
+      var list = ids.filter(function(id){
+        var c = document.querySelector('.card[data-id="' + id + '"]');
+        return c && c.dataset.signal === sig;
+      }).map(function(id){
+        var c = document.querySelector('.card[data-id="' + id + '"]');
+        return c.querySelector(".ttl").textContent;
+      });
+      if (list.length) lines.push(SIG_LABEL[sig] + " " + list.length + " — " + list.join(", "));
+    });
+    lines.push("→ " + SITE);
+    var txt = lines.join("\n");
+
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(
+        function(){ toast("점검표를 복사했어요. 메모장에 붙여넣으세요"); },
+        function(){ toast(SITE); }
+      );
+    } else {
+      toast(SITE);
+    }
+  });
+
+  function toast(msg){
+    var el = $("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(el._t);
+    el._t = setTimeout(function(){ el.classList.remove("show"); }, 2400);
+  }
+
+  /* ---------- 초기화 ---------- */
+  applyFilter();
+  renderMine();
+
+  if (location.hash === "#summary"){
+    setTimeout(function(){ $("dockBtn").click(); }, 60);
+  }
+})();
+</script>
+</body>
+</html>
