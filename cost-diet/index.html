@@ -1108,6 +1108,7 @@
 
   var lastTotal = null;
   var lastPicked = null;
+  var liveSrTimer = null;
 
   function updateTotals(){
     var picked = ITEMS.filter(function(it){ return state[it.id].on; }).length;
@@ -1126,13 +1127,17 @@
       if (dots[i].className !== cls) dots[i].className = cls;
     });
 
-    if (lastPicked !== null && picked !== lastPicked){
-      pulse($("liveN"), "livepop");
-      $("liveSr").textContent = "현재 " + picked + "개 항목, 월 " + fmt(total) + "원 입력됨";
-    }
+    if (lastPicked !== null && picked !== lastPicked) pulse($("liveN"), "livepop");
     if (lastTotal !== null && total !== lastTotal){
       pulse($("liveSum"), "livepop");
       pulse($("stickyTotal"), "livepop");
+    }
+    /* 화면 낭독기에는 타이핑이 멈춘 뒤 한 번만 알린다 */
+    if (lastPicked !== null){
+      clearTimeout(liveSrTimer);
+      liveSrTimer = setTimeout(function(){
+        $("liveSr").textContent = "현재 " + picked + "개 항목, 월 " + fmt(total) + "원 입력됨";
+      }, 700);
     }
     lastPicked = picked;
     lastTotal = total;
