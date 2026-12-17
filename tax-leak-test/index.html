@@ -389,7 +389,7 @@
   .copy{margin:14px 0 0;font-size:11.5px;color:#98a3b0;font-family:var(--font-mono)}
   .tb-foot{margin-top:18px}
   .tb-foot .tb{border-radius:12px;border:0}
-  .tb-foot .tb-in{padding:8px 10px}
+  .tb-foot .tb-in{padding:8px 10px;flex-wrap:wrap;overflow:visible}
 
   .toast{
     position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
@@ -422,7 +422,9 @@
 <header class="site-head">
   <div class="wrap head-in">
     <a class="brand" href="https://sy6421-muhan.github.io/" aria-label="실무 도구 모음 홈">
-      <span class="brand-mark" aria-hidden="true">🕳</span>
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2s6 6.3 6 10.1a6 6 0 0 1-12 0c0-3.8 6-10.1 6-10.1Z"/></svg>
+      </span>
       <span class="brand-txt">
         <span class="brand-name">내 세금 새는 구멍</span>
         <span class="brand-sub">1분 테스트 · OX 7문항</span>
@@ -718,8 +720,8 @@
     $("qtext").textContent = item.q;
     $("qsub").textContent = item.sub;
     var pr = document.querySelector(".progress");
-    pr.setAttribute("aria-valuenow", String(idx));
-    $("pbar").style.width = Math.round((idx / QS.length) * 100) + "%";
+    pr.setAttribute("aria-valuenow", String(idx+1));
+    $("pbar").style.width = Math.round(((idx + 1) / QS.length) * 100) + "%";
     $("qlive").textContent = "질문 " + (idx+1) + "번째, 전체 " + QS.length + "문항 중";
     $("prevBtn").disabled = (idx === 0);
     $("qtext").focus({ preventScroll: true });
@@ -739,7 +741,6 @@
       idx++;
       renderQ();
     } else {
-      // 진행바 100%
       document.querySelector(".progress").setAttribute("aria-valuenow", String(QS.length));
       $("pbar").style.width = "100%";
       setTimeout(renderResult, 160);
@@ -777,7 +778,7 @@
           '<span class="st">' + (isHit ? "해당" : "아니다") + '</span>' +
           '<span class="t"><b>Q' + (i+1) + '. ' + esc(item.tag) + ' — ' + esc(item.title) + need + '</b>' +
           '<small>' + esc(item.q) + '</small></span>' +
-          '<span class="cv" aria-hidden="true">▾</span>' +
+          '<span class="cv" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>' +
         '</summary>' +
         '<div class="body">' +
           '<p>' + item.body + '</p>' +
