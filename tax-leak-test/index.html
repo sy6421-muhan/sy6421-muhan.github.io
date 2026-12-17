@@ -578,7 +578,7 @@
       <div class="wrap">
         <p class="bh">NEXT</p>
         <h2 id="bridgeTitle">이것도 놓치고 계실 수 있어요</h2>
-        <p class="bp">환급·경비·고정비까지 같은 기준으로 만든 도구 3개입니다. <b id="orderNote">먼저 볼 순서</b></p>
+        <p class="bp">환급·경비·고정비까지 같은 기준으로 만든 도구 3개입니다. 아래 카드는 <b id="orderNote">답변에 맞춰</b> 정렬했습니다.</p>
         <div class="next" id="nextCards"></div>
         <p class="bnote">모든 도구는 무료이고, 어떤 도구도 특정 업체·대행 서비스를 권하지 않습니다.</p>
       </div>
@@ -828,7 +828,7 @@
         : '<a class="' + cls + '" href="' + c.href + '">' + inner + '<span class="go">' + esc(c.cta) + '</span></a>';
     });
     $("nextCards").innerHTML = html;
-    $("orderNote").textContent = ranked[0].score > 0 ? "지금 기준 순서" : "기본 순서";
+    $("orderNote").textContent = ranked[0].score > 0 ? "답변에 맞춰" : "기본 순서로";
   }
 
   function tierFor(n){
