@@ -177,6 +177,30 @@
     margin-top:26px;background:var(--card);border:1px solid var(--line);
     border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);
   }
+
+  /* 재방문 안내 */
+  .revisit{
+    display:flex;align-items:center;gap:11px;flex-wrap:wrap;
+    margin-top:22px;padding:13px 14px;
+    background:var(--gold-soft);border:1px solid #ecdfc6;border-radius:14px;
+  }
+  .revisit .rv-ic{
+    flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+    background:#fff;border:1px solid #ecdfc6;color:var(--gold);font-size:14px;
+  }
+  .revisit .rv-t{flex:1;min-width:0;line-height:1.35}
+  .revisit .rv-t b{display:block;font-size:13.5px;letter-spacing:-.01em;color:#6d4d1c}
+  .revisit .rv-t small{display:block;font-size:11.5px;color:#8a6d3f}
+  .revisit .rv-btn{
+    flex:none;border:1px solid #ddc9a4;background:#fff;color:#6d4d1c;
+    border-radius:9px;padding:7px 12px;font-size:12.5px;font-weight:750;
+  }
+  .revisit .rv-btn:hover{background:#fffdf7;border-color:var(--gold)}
+  .revisit .rv-x{
+    flex:none;border:0;background:none;color:#a08a63;font-size:16px;line-height:1;
+    padding:4px 2px;border-radius:6px;
+  }
+  .revisit .rv-x:hover{color:#6d4d1c}
   .facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
   .facts li{
     display:inline-flex;align-items:center;gap:6px;
@@ -274,6 +298,12 @@
   .scorecard h2{margin:8px 0 8px;font-size:clamp(21px,5vw,26px);letter-spacing:-.03em;line-height:1.34;font-weight:800;word-break:keep-all}
   .scorecard p{margin:0;color:var(--ink-soft);font-size:14.5px;word-break:keep-all}
   .scorecard p + p{margin-top:8px}
+  .delta{
+    display:inline-flex;align-items:center;gap:5px;margin-top:12px !important;
+    font-family:var(--font-mono);font-size:11.5px;letter-spacing:.01em;
+    background:#f6f4ef;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--muted);
+  }
+  .delta b{color:var(--ink-soft);font-weight:700}
 
   .callout{
     margin-top:14px;padding:14px 16px;border-radius:var(--radius-sm);
@@ -359,6 +389,18 @@
   .ncard.soon h4{color:var(--ink-soft)}
   .ncard .go{display:inline-flex;align-items:center;gap:4px;margin-top:9px;font-size:12.5px;font-weight:750;color:var(--teal-dark)}
   .ncard .go::after{content:"→"}
+  .ncard.first{border-color:var(--teal-line);box-shadow:var(--shadow);background:linear-gradient(180deg,#fff,#fbfdfb)}
+  .ncard.first.soon{border-style:solid;background:linear-gradient(180deg,#fffdfa,#f8fbf9)}
+  .pick{
+    display:inline-flex;align-items:center;gap:4px;margin-bottom:8px;
+    font-family:var(--font-mono);font-size:9.5px;font-weight:700;letter-spacing:.05em;
+    background:var(--teal);color:#fffdf9;border-radius:5px;padding:3px 7px;
+  }
+  .why{
+    display:flex;align-items:flex-start;gap:5px;margin-top:8px;
+    font-size:11.5px;color:#7b8896;line-height:1.45;word-break:keep-all;
+  }
+  .why::before{content:"↳";flex:none;color:var(--teal);font-weight:700}
 
   .actions{display:grid;gap:10px;margin-top:26px}
   @media (min-width:560px){.actions{grid-template-columns:1fr 1fr}}
@@ -447,6 +489,16 @@
         개인정보 입력도, 회원가입도 없습니다.
       </p>
 
+      <div class="revisit" id="revisit" hidden>
+        <span class="rv-ic" aria-hidden="true">↻</span>
+        <span class="rv-t">
+          <b id="rvTitle">지난번 기록이 있어요</b>
+          <small id="rvSub">그사이 바뀌었나요?</small>
+        </span>
+        <button type="button" class="rv-btn" id="rvStart">이어서 다시</button>
+        <button type="button" class="rv-x" id="rvClear" aria-label="지난 기록 지우기">×</button>
+      </div>
+
       <div class="startcard">
         <ul class="facts">
           <li>7문항 · 약 1분</li>
@@ -497,6 +549,7 @@
         <div class="score"><b id="scoreNum">0</b><span>/ 7</span></div>
         <h2 id="resTitle">…</h2>
         <p id="resDesc">…</p>
+        <p class="delta" id="deltaNote" hidden></p>
       </div>
 
       <p class="callout">
@@ -512,35 +565,22 @@
 
       <div class="sec-h">
         <h3>이것도 놓치고 계실 수 있어요</h3>
-        <span>다음 도구</span>
+        <span id="orderNote">먼저 볼 순서</span>
       </div>
-      <div class="next">
-        <div class="ncard soon">
-          <div class="nt"><span class="ic" aria-hidden="true">🧾</span><span class="tg">준비 중</span></div>
-          <h4>애매한 경비처리 신호통</h4>
-          <p>“이거 경비로 넣어도 되나?” 싶은 지출을 유형별로 걸러 주는 도구를 만들고 있습니다.</p>
-        </div>
-        <div class="ncard soon">
-          <div class="nt"><span class="ic" aria-hidden="true">🎯</span><span class="tg">준비 중</span></div>
-          <h4>숨은 공짜 돈 빙고판</h4>
-          <p>신청만 하면 받는 지원금·감면을 빙고처럼 하나씩 지워 가는 판을 준비하고 있습니다.</p>
-        </div>
-        <a class="ncard" href="https://sy6421-muhan.github.io/tax-helper/">
-          <div class="nt"><span class="ic" aria-hidden="true">🧭</span><span class="tg on">지금 바로</span></div>
-          <h4>절세나침반 · 절세액 계산기</h4>
-          <p>노란우산·연금저축·IRP까지 넣어 종합소득세 절세액을 모의 계산해 보세요.</p>
-          <span class="go">계산하러 가기</span>
-        </a>
-      </div>
+      <div class="next" id="nextCards"></div>
 
       <div class="actions">
         <button class="btn-ghost" type="button" id="restartBtn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>
           다시 테스트하기
         </button>
-        <button class="btn-ghost" type="button" id="copyBtn">
+        <button class="btn-ghost" type="button" id="shareBtn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>
-          링크 복사해서 공유
+          공유 문구 복사
+        </button>
+        <button class="btn-ghost" type="button" id="nativeShareBtn" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M4 14v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></svg>
+          카톡·문자로 보내기
         </button>
       </div>
 
@@ -702,6 +742,105 @@
   var $ = function(id){ return document.getElementById(id); };
   var intro = $("intro"), quiz = $("quiz"), result = $("result");
 
+  /* ---------- 지난 기록 (localStorage) ---------- */
+  var SITE = "https://sy6421-muhan.github.io/tax-leak-test/";
+  var KEY = "taxleak.result.v1";
+
+  function loadSaved(){
+    try{
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return null;
+      var o = JSON.parse(raw);
+      if (!o || typeof o.score !== "number" || !o.ts) return null;
+      return o;
+    }catch(e){ return null; }
+  }
+  function saveResult(score){
+    try{
+      localStorage.setItem(KEY, JSON.stringify({ score:score, ts:Date.now(), answers:answers.slice() }));
+    }catch(e){}
+  }
+  function clearSaved(){ try{ localStorage.removeItem(KEY); }catch(e){} }
+  function pad(n){ return (n < 10 ? "0" : "") + n; }
+  function fmtDate(ts){
+    var d = new Date(ts);
+    return d.getFullYear() + "." + pad(d.getMonth()+1) + "." + pad(d.getDate());
+  }
+
+  var saved = loadSaved();
+
+  /* ---------- 다음 걸음 카드 (답변에 따라 순서·이유가 바뀝니다) ---------- */
+  var CARDS = [
+    {
+      id:"expense", icon:"🧾", soon:true, title:"애매한 경비처리 신호통",
+      desc:"“이거 경비로 넣어도 되나?” 싶은 지출을 유형별로 걸러 주는 도구를 만들고 있습니다.",
+      weights:{ 1:3, 0:2, 3:2, 6:1 }
+    },
+    {
+      id:"bingo", icon:"🎯", soon:true, title:"숨은 공짜 돈 빙고판",
+      desc:"신청만 하면 받는 지원금·감면을 빙고처럼 하나씩 지워 가는 판을 준비하고 있습니다.",
+      weights:{ 5:3, 4:2 }
+    },
+    {
+      id:"compass", icon:"🧭", soon:false, title:"절세나침반 · 절세액 계산기",
+      desc:"노란우산·연금저축·IRP까지 넣어 종합소득세 절세액을 모의 계산해 보세요.",
+      href:"https://sy6421-muhan.github.io/tax-helper/", cta:"계산하러 가기",
+      weights:{ 2:3, 0:1, 6:1 }
+    }
+  ];
+
+  function rankCards(){
+    var list = CARDS.map(function(c){
+      var total = 0, reasons = [];
+      Object.keys(c.weights).forEach(function(k){
+        var i = Number(k);
+        if (answers[i] === 1){ total += c.weights[k]; reasons.push({ i:i, w:c.weights[k] }); }
+      });
+      reasons.sort(function(a,b){ return (b.w - a.w) || (a.i - b.i); });
+      return { card:c, score:total, reasons:reasons, base:CARDS.indexOf(c) };
+    });
+    list.sort(function(a,b){ return (b.score - a.score) || (a.base - b.base); });
+    return list;
+  }
+
+  function whyText(entry){
+    if (!entry.reasons.length) return "해당 항목이 없어 기본 순서로 보여드려요";
+    var parts = entry.reasons.slice(0,2).map(function(r){
+      return "Q" + (r.i+1) + " ‘" + QS[r.i].tag + "’";
+    });
+    return parts.join(" · ") + " 답변 때문";
+  }
+
+  function renderCards(){
+    var ranked = rankCards();
+    var html = "";
+    ranked.forEach(function(entry, n){
+      var c = entry.card;
+      var first = (n === 0 && entry.score > 0);
+      var cls = "ncard" + (c.soon ? " soon" : "") + (first ? " first" : "");
+      var tg = c.soon ? '<span class="tg">준비 중</span>' : '<span class="tg on">지금 바로</span>';
+      var inner =
+        '<div class="nt"><span class="ic" aria-hidden="true">' + c.icon + '</span>' + tg + '</div>' +
+        (first ? '<span class="pick">여기부터 보세요</span>' : '') +
+        '<h4>' + esc(c.title) + '</h4>' +
+        '<p>' + esc(c.desc) + '</p>' +
+        '<div class="why">' + esc(whyText(entry)) + '</div>';
+      html += c.soon
+        ? '<div class="' + cls + '">' + inner + '</div>'
+        : '<a class="' + cls + '" href="' + c.href + '">' + inner + '<span class="go">' + esc(c.cta) + '</span></a>';
+    });
+    $("nextCards").innerHTML = html;
+    $("orderNote").textContent = ranked[0].score > 0 ? "지금 기준 순서" : "기본 순서";
+  }
+
+  function showRevisit(){
+    if (!saved){ $("revisit").hidden = true; return; }
+    $("revisit").hidden = false;
+    $("rvTitle").textContent = "지난번에 " + saved.score + "개 나왔어요";
+    $("rvSub").textContent = fmtDate(saved.ts) + " 기록 · 그사이 바뀌었나요?";
+  }
+  showRevisit();
+
   function tierFor(n){
     for (var i=0;i<TIERS.length;i++){ if(n>=TIERS[i].min && n<=TIERS[i].max) return TIERS[i]; }
     return TIERS[TIERS.length-1];
@@ -760,6 +899,18 @@
     $("resDesc").textContent = t.desc;
     $("countNote").textContent = "해당 " + score + "개 / 7개";
 
+    if (saved && typeof saved.score === "number"){
+      var diff = score - saved.score;
+      var move = diff === 0 ? "지난번과 같아요"
+        : (diff < 0 ? "지난번보다 " + Math.abs(diff) + "개 줄었어요" : "지난번보다 " + diff + "개 늘었어요");
+      $("deltaNote").hidden = false;
+      $("deltaNote").innerHTML = "지난번 <b>" + saved.score + "개</b> → 이번 <b>" + score + "개</b> · " + move;
+    } else {
+      $("deltaNote").hidden = true;
+    }
+
+    renderCards();
+
     var hits = [], oks = [];
     QS.forEach(function(item, i){
       (answers[i] === 1 ? hits : oks).push({ item: item, i: i });
@@ -804,10 +955,17 @@
     window.scrollTo({ top: 0, behavior: "smooth" });
     $("resTitle").setAttribute("tabindex", "-1");
     $("resTitle").focus({ preventScroll: true });
+
+    saved = { score:score, ts:Date.now() };
+    saveResult(score);
   }
 
   // 이벤트
   $("startBtn").addEventListener("click", start);
+  $("rvStart").addEventListener("click", start);
+  $("rvClear").addEventListener("click", function(){
+    clearSaved(); saved = null; showRevisit(); toast("지난 기록을 지웠어요");
+  });
   $("restartBtn").addEventListener("click", start);
   $("prevBtn").addEventListener("click", function(){
     if (idx > 0){ idx--; renderQ(); }
@@ -830,15 +988,33 @@
     el._t = setTimeout(function(){ el.classList.remove("show"); }, 2200);
   }
 
-  $("copyBtn").addEventListener("click", function(){
-    var url = "https://sy6421-muhan.github.io/tax-leak-test/";
+  function shareText(){
+    var score = answers.filter(function(v){ return v === 1; }).length;
+    return "내 세금 새는 구멍 " + score + "개 나왔다.\n1분 OX 테스트로 확인해 보세요 → " + SITE;
+  }
+
+  $("shareBtn").addEventListener("click", function(){
+    var txt = shareText();
     if (navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(url).then(function(){ toast("링크를 복사했어요"); },
-        function(){ toast(url); });
+      navigator.clipboard.writeText(txt).then(
+        function(){ toast("공유 문구를 복사했어요. 카톡에 붙여넣으세요"); },
+        function(){ toast(SITE); }
+      );
     } else {
-      toast(url);
+      toast(SITE);
     }
   });
+
+  if (navigator.share){
+    $("nativeShareBtn").hidden = false;
+    $("nativeShareBtn").addEventListener("click", function(){
+      navigator.share({
+        title:"내 세금 새는 구멍 1분 테스트",
+        text:shareText(),
+        url:SITE
+      }).catch(function(){});
+    });
+  }
 
   // URL에 #start 가 있으면 바로 시작
   if (location.hash === "#start"){ start(); }
