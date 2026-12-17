@@ -14,7 +14,12 @@
 </style>
 </head>
 <body>
-<div class="bar">390 × 844 미리보기 · <b>tax-leak-test (build 20261217b)</b></div>
-<div class="frame"><iframe id="f" title="미리보기" src="/tax-leak-test/?v=build1217b"></iframe></div>
+<div class="bar">390 × 844 미리보기 · <b id="lbl"></b></div>
+<div class="frame"><iframe id="f" title="미리보기"></iframe></div>
+<script>
+  var b = new URLSearchParams(location.search).get('b') || '1';
+  document.getElementById('lbl').textContent = 'tax-leak-test · build ' + b;
+  document.getElementById('f').src = '/tax-leak-test/?v=tlt' + b;
+</script>
 </body>
 </html>
