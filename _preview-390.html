@@ -20,7 +20,7 @@
   var p = new URLSearchParams(location.search).get('p');
   if (p && /^[a-z0-9-]+$/.test(p)) {
     document.getElementById('lbl').textContent = p;
-    document.getElementById('f').src = '/' + p + '/?v=m';
+    document.getElementById('f').src = '/' + p + '/?v=' + Date.now();
   }
 </script>
 </body>
