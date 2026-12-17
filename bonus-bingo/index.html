@@ -238,8 +238,11 @@
   }
   .cell:active{transform:scale(.975)}
   /* 도장 찍을 때 짧게 눌리는 느낌 — box-shadow를 건드리지 않아 빙고 줄 표시와 겹치지 않는다 */
-  @keyframes stampPop{0%{transform:scale(1)}40%{transform:scale(.94)}100%{transform:scale(1)}}
-  .cell.pop{animation:stampPop .42s ease}
+  @keyframes stampPop{0%{transform:scale(1)}32%{transform:scale(.93)}68%{transform:scale(1.03)}100%{transform:scale(1)}}
+  .cell.pop{animation:stampPop .46s cubic-bezier(.3,.9,.4,1)}
+  /* 방금 찍힌 도장 표시는 위에서 '쿵' 내려앉듯 들어왔다가 제자리로 */
+  @keyframes stampIn{0%{transform:rotate(-8deg) scale(1.7);opacity:0}55%{transform:rotate(-8deg) scale(.92);opacity:1}100%{transform:rotate(-8deg) scale(1)}}
+  .cell.just-stamped .stampmark{animation:stampIn .34s cubic-bezier(.22,1.35,.36,1)}
   .cell:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
   .cell .row1{display:flex;align-items:center;justify-content:space-between;width:100%;gap:4px}
   .cnum{
@@ -397,6 +400,9 @@
   .sbtn.primary{background:var(--teal);color:#fffdf9;border:1px solid var(--teal)}
   .sbtn.ghost,.sbtn.stamp{background:#fff;color:var(--ink);border:1.5px solid var(--line-2)}
   .sbtn.stamp[aria-pressed="true"]{background:var(--teal-soft);color:var(--teal-dark);border:1.5px solid var(--teal-line)}
+  /* 시트가 열려 있을 때 바로 눈에 들어오는 피드백 — 버튼 자체가 도장처럼 한 번 눌린다 */
+  @keyframes btnstamp{0%{transform:scale(1)}32%{transform:scale(.955)}70%{transform:scale(1.012)}100%{transform:scale(1)}}
+  .sbtn.stamp.press{animation:btnstamp .3s cubic-bezier(.3,.9,.4,1)}
   .sbtn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
   .sheet-alt{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:2px}
   .sheet-alt a{
@@ -885,6 +891,7 @@
   var stampBtn = document.getElementById("stampBtn");
   var goBtn = document.getElementById("goBtn");
   var current = -1;
+  var pendingFlash = -1;
 
   /* ---------------- 저장/불러오기 (브라우저에만) ---------------- */
   function load(){
@@ -1017,7 +1024,15 @@
   }
 
   closeBtn.addEventListener("click", closeSheet);
-  sheet.addEventListener("close", function(){ document.body.classList.remove("no-scroll"); });
+  sheet.addEventListener("close", function(){
+    document.body.classList.remove("no-scroll");
+    /* 방금 찍은 칸은 시트를 닫는 순간 보드에서 팝으로 확인된다 */
+    if (pendingFlash >= 0){
+      var i = pendingFlash;
+      pendingFlash = -1;
+      setTimeout(function(){ frameFlash(i); }, 80);
+    }
+  });
   /* 바깥(백드롭) 누르면 닫기 */
   sheet.addEventListener("click", function(e){
     if(e.target === sheet){ closeSheet(); }
@@ -1026,16 +1041,20 @@
   stampBtn.addEventListener("click", function(){
     if(current < 0) return;
     var before = completedLines().length;
+    var stamped = false;
     if(done.has(current)){
       done.delete(current);
       showToast(ITEMS[current].n + " 도장을 지웠습니다");
     }else{
       done.add(current);
-      frameFlash(current);
+      stamped = true;
       showToast(ITEMS[current].n + " 도장 완료");
     }
     save();
     paint();
+    pressStampBtn();
+    /* 보드는 시트에 가려져 있으니, 닫을 때 그 칸이 팝을 준다 */
+    if (stamped) pendingFlash = current;
     syncStampBtn();
     var after = completedLines().length;
     if(after > before){ showToast("빙고 " + after + "줄! " + bingoWord(after)); }
@@ -1052,11 +1071,18 @@
   function frameFlash(i){
     var el = board.querySelector('.cell[data-i="' + i + '"]');
     if(!el) return;
-    el.classList.remove("pop");
+    el.classList.remove("pop","just-stamped");
     /* 리플로우를 한 번 강제해 같은 칸을 다시 찍어도 애니메이션이 다시 돈다 */
     void el.offsetWidth;
-    el.classList.add("pop");
-    setTimeout(function(){ el.classList.remove("pop"); }, 460);
+    el.classList.add("pop","just-stamped");
+    setTimeout(function(){ el.classList.remove("pop","just-stamped"); }, 480);
+  }
+
+  function pressStampBtn(){
+    stampBtn.classList.remove("press");
+    void stampBtn.offsetWidth;
+    stampBtn.classList.add("press");
+    setTimeout(function(){ stampBtn.classList.remove("press"); }, 320);
   }
 
   /* ---------------- 기록 지우기 (두 번 눌러 확인) ---------------- */

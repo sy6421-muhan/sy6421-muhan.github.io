@@ -425,7 +425,10 @@
   @keyframes dockin{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
   .dock-in{max-width:var(--wrap);margin-inline:auto;display:flex;align-items:center;gap:10px}
   .dock-txt{flex:1;min-width:0;font-size:12.5px;color:#dfe7e3;line-height:1.35}
-  .dock-txt b{color:#fffdf9;font-weight:800}
+  .dock-txt b{color:#fffdf9;font-weight:800;display:inline-block;transform-origin:50% 75%}
+  /* ‘내 지출’을 체크할 때마다 독의 개수 숫자가 한 번 튄다 (금방 돌아옴) */
+  @keyframes dockpop{0%{transform:scale(1)}30%{transform:scale(1.45)}62%{transform:scale(.96)}100%{transform:scale(1)}}
+  .dock-txt b.pop{animation:dockpop .38s cubic-bezier(.22,1.2,.36,1)}
   .dock-txt .dots{display:inline-flex;align-items:center;gap:8px;margin-left:2px;font-family:var(--font-mono);font-size:11px}
   .dock-txt .dots span{display:inline-flex;align-items:center;gap:4px}
   .dock-btn{
@@ -1251,6 +1254,7 @@
 
   var state = { cat:"all", sig:"all", q:"" };
   var mine = loadMine();
+  var lastDockTotal = null;
 
   function $(id){ return document.getElementById(id); }
 
@@ -1443,6 +1447,16 @@
     $("sumBadge").textContent = "표시 " + total + "개 / 12";
     $("nG").textContent = g; $("nY").textContent = y; $("nR").textContent = r;
     $("dockN").textContent = total;
+    if (lastDockTotal !== null && total > lastDockTotal){
+      /* 숫자가 커진 순간에만 짧게 팝 — 첫 렌더나 삭제 시에는 조용히 넘어간다 */
+      var nEl = $("dockN");
+      nEl.classList.remove("pop");
+      void nEl.offsetWidth;
+      nEl.classList.add("pop");
+      clearTimeout(nEl._pt);
+      nEl._pt = setTimeout(function(){ nEl.classList.remove("pop"); }, 420);
+    }
+    lastDockTotal = total;
     $("dockG").textContent = g; $("dockY").textContent = y; $("dockR").textContent = r;
     $("sumEmpty").hidden = total > 0;
     $("sumRow").hidden = total === 0;
