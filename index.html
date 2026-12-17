@@ -175,9 +175,34 @@
     .tool.featured .tool-top{justify-content:flex-start;align-items:center}
     .tool.featured .tool-meta{margin:0;padding:0;border:0;flex-direction:column;align-items:flex-end;gap:10px;min-width:150px}
   }
+
+  /* ===== 도구 연결바 (징검다리) ===== */
+  .tb{background:#111a26;border-bottom:1px solid rgba(255,255,255,.08)}
+  .tb-in{display:flex;align-items:center;gap:6px;max-width:1160px;margin-inline:auto;padding:9px 16px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .tb-in::-webkit-scrollbar{display:none}
+  .tb-lab{flex:none;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8fa0b3;padding-right:4px}
+  .tb a,.tb .tb-soon{flex:none;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;border:1px solid transparent;text-decoration:none}
+  .tb a{color:#dbe3ea}
+  .tb a:hover{background:rgba(255,255,255,.09);color:#fff}
+  .tb a.tb-cur{background:#e8f2ee;color:#084c42;border-color:#bfd9d1}
+  .tb a.tb-cur:hover{background:#fff;color:#084c42}
+  .tb .tb-soon{color:#7d8da0;border:1px dashed rgba(255,255,255,.22);cursor:default}
+  .tb .tb-soon b{font-size:9px;font-weight:600;letter-spacing:.06em;color:#8fa0b3;background:rgba(255,255,255,.07);padding:1px 5px;border-radius:4px;white-space:nowrap}
 </style>
 </head>
 <body>
+
+<!-- ===== 도구 연결바 (징검다리) ===== -->
+<nav class="tb" aria-label="도구 연결바">
+  <div class="tb-in">
+    <span class="tb-lab">도구</span>
+    <a href="https://sy6421-muhan.github.io/tax-helper/">절세나침반</a>
+    <a href="https://sy6421-muhan.github.io/tax-leak-test/">세금 새는 구멍 테스트</a>
+    <span class="tb-soon">경비처리 신호통<b>준비 중</b></span>
+    <span class="tb-soon">공짜 돈 빙고<b>준비 중</b></span>
+    <span class="tb-soon">고정비 다이어트<b>준비 중</b></span>
+  </div>
+</nav>
 
 <header class="site">
   <div class="wrap">
@@ -194,13 +219,13 @@
     <section class="hero">
       <span class="eyebrow">소상공인 · 1인 사업자</span>
       <h1>일할 때 바로 쓰는 <span>계산기와 도구</span>를<br>한곳에 모았습니다</h1>
-      <p class="lede">회원가입도, 설치도 없이 브라우저에서 바로 쓰는 실무 도구입니다. 지금은 종합소득세 절세 계산기가 열려 있습니다.</p>
+      <p class="lede">회원가입도, 설치도 없이 브라우저에서 바로 쓰는 실무 도구입니다. 지금은 종합소득세 절세 계산기와 세금 새는 구멍 1분 테스트가 열려 있습니다.</p>
     </section>
 
     <section class="tools" aria-labelledby="tools-title">
       <div class="sec-head">
         <h2 id="tools-title">도구</h2>
-        <span class="count">1 open · 2 planned</span>
+        <span class="count">2 open · 3 planned</span>
       </div>
 
       <div class="grid">
@@ -220,28 +245,50 @@
           </div>
         </a>
 
+        <a class="tool" href="https://sy6421-muhan.github.io/tax-leak-test/">
+          <div class="tool-top">
+            <span class="tool-icon" aria-hidden="true">🕳</span>
+            <span class="tag">운영 중</span>
+          </div>
+          <h3>세금 새는 구멍 1분 테스트</h3>
+          <p>OX 7문항으로 1인 사업자·프리랜서가 실제로 놓치는 항목을 짙어 봅니다. 해당 항목마다 30초 설명과 홈택스·국세청 링크로 바로 이어지고, 금액은 단정하지 않습니다. 가입도 입력도 없습니다.</p>
+          <div class="tool-meta">
+            <span>tax-leak-test</span>
+            <span class="go">바로가기</span>
+          </div>
+        </a>
+
         <div class="tool soon" aria-disabled="true">
           <div class="tool-top">
-            <span class="tool-icon" aria-hidden="true">📄</span>
+            <span class="tool-icon" aria-hidden="true">🧾</span>
             <span class="tag">준비 중</span>
           </div>
-          <h3>사업 서류 체크리스트</h3>
-          <p>견적·계약·세금계산서처럼 놓치기 쉬운 서류를 상황별로 확인하는 도구를 만들고 있습니다.</p>
+          <h3>애매한 경비처리 신호통</h3>
+          <p>“이거 경비로 넣어도 되나?” 싶은 지출을 유형별로 걸러 주는 도구를 만들고 있습니다.</p>
         </div>
 
         <div class="tool soon" aria-disabled="true">
           <div class="tool-top">
-            <span class="tool-icon" aria-hidden="true">🧮</span>
+            <span class="tool-icon" aria-hidden="true">🎯</span>
             <span class="tag">준비 중</span>
           </div>
-          <h3>단가·마진 계산기</h3>
-          <p>재료비와 인건비를 넣어 적정 견적 단가와 남는 마진을 확인하는 계산기입니다.</p>
+          <h3>숨은 공짜 돈 빙고판</h3>
+          <p>신청만 하면 받는 지원금·감면을 빙고처럼 하나씩 지워 가는 판을 준비하고 있습니다.</p>
+        </div>
+
+        <div class="tool soon" aria-disabled="true">
+          <div class="tool-top">
+            <span class="tool-icon" aria-hidden="true">📉</span>
+            <span class="tag">준비 중</span>
+          </div>
+          <h3>고정비 다이어트</h3>
+          <p>매달 새는 구독·수수료·통신비를 찾아 줄이는 계산기를 만들고 있습니다.</p>
         </div>
 
       </div>
 
       <div class="notice">
-        <b>안내</b> — 계산 결과는 참고용 모의 계산이며, 신고·신청의 최종 판단은 국세청 홈택스와 공식 공고를 확인해 주세요. 각 도구의 계산 기준과 갱신일은 해당 페이지에 표시되어 있습니다.
+        <b>안내</b> — 계산·진단 결과는 참고용이며, 신고·신청의 최종 판단은 국세청 홈택스와 공식 공고를 확인해 주세요. 각 도구의 계산 기준과 갱신일은 해당 페이지에 표시되어 있습니다.
       </div>
 
     </section>
@@ -252,7 +299,7 @@
   <div class="wrap">
     <div class="row">
       <span>© 2026 실무 도구 모음 · 개인이 운영하는 무료 도구입니다.</span>
-      <span><a href="https://sy6421-muhan.github.io/tax-helper/">절세나침반</a> · <a href="https://github.com/sy6421-muhan">GitHub</a></span>
+      <span><a href="https://sy6421-muhan.github.io/tax-helper/">절세나침반</a> · <a href="https://sy6421-muhan.github.io/tax-leak-test/">세금 새는 구멍 테스트</a> · <a href="https://github.com/sy6421-muhan">GitHub</a></span>
     </div>
   </div>
 </footer>
